@@ -457,14 +457,16 @@
     var pk = v.packages ? '<div class="svc-sub"><h4>' + ui["svc.fees"] + (v.priceUnit ? ' <small>(' + esc(t(v.priceUnit)) + ")</small>" : "") +
       '</h4><table class="svc-fees">' + v.packages.map(function (p) {
         var note = p.note ? '<small class="svc-note">' + (p.mail && s.email ? '<a href="mailto:' + esc(s.email) + '">' + esc(t(p.note)) + "</a>" : esc(t(p.note))) + "</small>" : "";
-        return "<tr><th>" + esc(t(p.name)) + (p.time ? "<small>" + ui["svc.time"] + " " + esc(t(p.time)) + "</small>" : "") + note +
+        return "<tr><th>" + rich(t(p.name)) + (p.time ? "<small>" + ui["svc.time"] + " " + esc(t(p.time)) + "</small>" : "") + note +
           "</th><td>" + [].concat(t(p.price)).map(esc).join("<br>") + (p.priceNote ? "<small>" + esc(t(p.priceNote)) + "</small>" : "") + "</td></tr>";
       }).join("") + "</table>" + (v.feeNote ? '<p class="svc-feenote">' + esc(t(v.feeNote)) + "</p>" : "") + "</div>" : "";
     var st = v.steps ? '<div class="svc-sub"><h4>' + ui["svc.steps"] + '</h4><ol class="svc-steps">' + v.steps.map(function (x) {
-        return "<li><b>" + esc(t(x.title)) + "</b><span>" + esc(t(x.body)) + "</span></li>";
+        return "<li><b>" + rich(t(x.title)) + "</b><span>" + rich(t(x.body)) + "</span></li>";
       }).join("") + "</ol>" + (v.timeline ? '<p class="svc-time"><b>' + ui["svc.timeline"] + "</b> " + esc(t(v.timeline)) + "</p>" : "") + "</div>" : "";
     var smp = v.sample ? '<div class="sample"><b>' + ui["svc.sample"] + "</b><span>" + esc(t(v.sample)) + "</span></div>" : "";
-    return '<div class="svc-detail"><div class="svc-a">' + pk + smp + '</div><div class="svc-b">' + st + "</div>" +
+    var tg = v.targets ? '<div class="svc-sub"><h4>' + esc(t(v.targets.title)) + '</h4><ol class="svc-targets">' + v.targets.items.map(function (x) {
+        return "<li>" + rich(t(x)) + "</li>"; }).join("") + "</ol></div>" : "";
+    return '<div class="svc-detail"><div class="svc-a">' + pk + smp + '</div><div class="svc-b">' + tg + st + "</div>" +
       (v.packages ? '<div class="svc-c">' + svcForm(v) + "</div>" : "") + "</div>";
   }
   var svcSel = null;
@@ -480,7 +482,7 @@
       var on = x.id === v.id;
       return '<a class="svc-tab' + (on ? " on" : "") + '" role="tab" aria-selected="' + on + '" href="service.html?id=' + encodeURIComponent(x.id) + '" data-id="' + esc(x.id) + '">' + esc(t(x.title)) + "</a>";
     }).join("") + "</div>";
-    var body = '<div class="svc-head"><h2>' + esc(t(v.title)) + badge(v) + "</h2><p>" + esc(t(v.body)) + "</p></div>";
+    var body = '<div class="svc-head"><h2>' + rich(t(v.title)) + badge(v) + "</h2><p>" + rich(t(v.body)) + "</p></div>";
     if (v.packages || v.steps) {
       body += svcDetail(v);
     } else {

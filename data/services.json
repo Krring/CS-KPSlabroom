@@ -205,12 +205,12 @@
       },
       {
         "title": {
-          "th": "ตรวจคุณภาพข้อมูลและประกอบจีโนม",
-          "en": "Read quality control and genome assembly"
+          "th": "ตรวจคุณภาพข้อมูล ประกอบจีโนม และตรวจการปนเปื้อน",
+          "en": "Read quality control, genome assembly, and contamination check"
         },
         "body": {
-          "th": "ตรวจคุณภาพข้อมูลลำดับเบส (Quality Control; QC) แล้วประกอบเป็นจีโนม (genome assembly)",
-          "en": "Sequencing reads are quality-checked (quality control, QC) and assembled into a genome."
+          "th": "ตรวจคุณภาพข้อมูลลำดับเบส (Quality Control; QC) ประกอบเป็นจีโนม (genome assembly) และวิเคราะห์การปนเปื้อนในจีโนม (genome contamination)",
+          "en": "Sequencing reads are quality-checked (quality control, QC), assembled into a genome, and the assembled genome is analysed for contamination."
         }
       },
       {
@@ -256,18 +256,123 @@
   {
     "id": "antagonism",
     "title": {
-      "th": "ทดสอบการยับยั้งเชื้อสาเหตุโรคพืช",
-      "en": "Antagonism testing against plant pathogens"
+      "th": "ทดสอบการยับยั้งเชื้อสาเหตุโรคพืชด้วยวิธี dual culture",
+      "en": "Dual culture assay against plant pathogens"
     },
     "body": {
-      "th": "ทดสอบด้วยวิธี dual culture บนจานอาหาร และรายงานเปอร์เซ็นต์การยับยั้งการเจริญของเส้นใย",
-      "en": "Dual-culture plate assays reporting percentage inhibition of mycelial growth."
+      "th": "ทดสอบความสามารถของเชื้อจุลินทรีย์ปฏิปักษ์ในการยับยั้งการเจริญของเชื้อสาเหตุโรคพืชด้วยวิธี dual culture บนจานอาหารเลี้ยงเชื้อ โดยใช้เชื้อสาเหตุโรคพืชของห้องปฏิบัติการ 8 ชนิด ทดสอบ 3 ซ้ำ และรายงานผลเป็นเปอร์เซ็นต์การยับยั้ง (% inhibition)",
+      "en": "Assessment of the ability of antagonistic microorganisms to inhibit the growth of plant pathogens by dual culture on agar plates, using eight pathogens held by the laboratory. Each test is done in triplicate and reported as percentage inhibition (% inhibition)."
     },
+    "packages": [
+      {
+        "name": {
+          "th": "ทดสอบ dual culture 3 ซ้ำ (เชื้อปฏิปักษ์ 1 ไอโซเลต : เชื้อสาเหตุโรค 1 ชนิด)",
+          "en": "Dual culture assay in triplicate (one antagonist isolate : one pathogen)"
+        },
+        "time": {
+          "th": "30 วัน",
+          "en": "30 days"
+        },
+        "price": {
+          "th": "1,000 บาท",
+          "en": "1,000 THB"
+        }
+      }
+    ],
+    "priceUnit": {
+      "th": "ต่อเชื้อปฏิปักษ์ 1 ไอโซเลต กับเชื้อสาเหตุโรค 1 ชนิด",
+      "en": "per antagonist isolate against one pathogen"
+    },
+    "targets": {
+      "title": {
+        "th": "เชื้อสาเหตุโรคพืชที่ให้บริการ",
+        "en": "Pathogens available for testing"
+      },
+      "items": [
+        {
+          "th": "เชื้อรา *Phytophthora* sp. สาเหตุโรคเน่าดำในกล้วยไม้ และโรครากเน่าโคนเน่าทุเรียน",
+          "en": "*Phytophthora* sp., causing black rot of orchids and root and stem rot of durian"
+        },
+        {
+          "th": "เชื้อรา *Fusarium* sp. ที่แยกได้จากทุเรียน",
+          "en": "*Fusarium* sp. isolated from durian"
+        },
+        {
+          "th": "เชื้อรา *Colletotrichum* sp. สาเหตุโรคแอนแทรกโนสพริก",
+          "en": "*Colletotrichum* sp., causing chili anthracnose"
+        },
+        {
+          "th": "เชื้อรา *Rhizoctonia* sp. สาเหตุโรคกาบใบแห้งข้าว",
+          "en": "*Rhizoctonia* sp., causing rice sheath blight"
+        },
+        {
+          "th": "เชื้อรา *Bipolaris maydis* สาเหตุโรคใบไหม้แผลเล็กข้าวโพด",
+          "en": "*Bipolaris maydis*, causing southern corn leaf blight"
+        },
+        {
+          "th": "เชื้อรา *Cercospora* sp. สาเหตุโรคใบจุดพริก",
+          "en": "*Cercospora* sp., causing chili leaf spot"
+        },
+        {
+          "th": "แบคทีเรีย *Xanthomonas oryzae* pv. *oryzae* สาเหตุโรคขอบใบแห้งข้าว",
+          "en": "*Xanthomonas oryzae* pv. *oryzae*, causing bacterial leaf blight of rice"
+        },
+        {
+          "th": "แบคทีเรีย *Ralstonia pseudosolanacearum* สาเหตุโรคเหี่ยวในพริกและมะเขือเทศ",
+          "en": "*Ralstonia pseudosolanacearum*, causing bacterial wilt of chili and tomato"
+        }
+      ]
+    },
+    "steps": [
+      {
+        "title": {
+          "th": "รับเชื้อปฏิปักษ์และเลือกเชื้อสาเหตุโรค",
+          "en": "Antagonist submission and pathogen selection"
+        },
+        "body": {
+          "th": "ผู้รับบริการส่งเชื้อปฏิปักษ์ และเลือกเชื้อสาเหตุโรคพืชที่ต้องการทดสอบจากรายการของห้องปฏิบัติการ",
+          "en": "The client sends the antagonist and chooses the pathogens to test from the laboratory's list."
+        }
+      },
+      {
+        "title": {
+          "th": "ทดสอบด้วยวิธี dual culture",
+          "en": "Dual culture assay"
+        },
+        "body": {
+          "th": "เลี้ยงเชื้อปฏิปักษ์ร่วมกับเชื้อสาเหตุโรคบนจานอาหารเลี้ยงเชื้อ ทดสอบ 3 ซ้ำ",
+          "en": "The antagonist and the pathogen are grown together on agar plates, in triplicate."
+        }
+      },
+      {
+        "title": {
+          "th": "ประเมินการยับยั้ง",
+          "en": "Inhibition assessment"
+        },
+        "body": {
+          "th": "วัดการเจริญของเชื้อสาเหตุโรคและคำนวณเปอร์เซ็นต์การยับยั้ง (% inhibition)",
+          "en": "Pathogen growth is measured and percentage inhibition (% inhibition) is calculated."
+        }
+      },
+      {
+        "title": {
+          "th": "ส่งมอบผล",
+          "en": "Deliverables"
+        },
+        "body": {
+          "th": "วิธีการทดสอบ ภาพถ่ายผลการทดสอบ และค่าเปอร์เซ็นต์การยับยั้ง (% inhibition)",
+          "en": "The test method, photographs of the results, and percentage inhibition values."
+        }
+      }
+    ],
     "sample": {
-      "th": "เชื้อปฏิปักษ์และเชื้อสาเหตุโรค",
-      "en": "Antagonist and pathogen cultures"
+      "th": "เชื้อปฏิปักษ์บริสุทธิ์ ขีดเชื้อแบบ cross streak",
+      "en": "Pure culture of the antagonist, cross-streaked"
     },
-    "example": true
+    "feeNote": {
+      "th": "หมายเหตุ: ค่าบริการไม่รวมค่าอำนวยการของมหาวิทยาลัย 15%",
+      "en": "Note: Fees do not include the university's 15% administrative fee."
+    }
   },
   {
     "id": "pgp-traits",

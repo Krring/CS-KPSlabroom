@@ -150,6 +150,7 @@ main > .block { max-width: 76rem; margin-inline: auto; padding-block: clamp(1.75
 .svc { padding-block: 1.25rem 2rem; border-top: 1px solid var(--ink); display: grid; gap: 0.6rem; align-content: start; }
 .svc h3 { font-size: 1.15rem; font-weight: 500; line-height: 1.5; }
 .svc p { color: var(--muted); font-size: 0.97rem; font-weight: 300; }
+.svc > p { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 5; line-clamp: 5; overflow: hidden; }
 .svc .sample, #svc-page .sample { margin-top: 0.3rem; font-size: 0.9rem; display: flex; gap: 0.6rem; align-items: baseline; }
 .svc .sample b, #svc-page .sample b { font-weight: 500; color: var(--accent-ink); white-space: nowrap; }
 .svc .sample span, #svc-page .sample span { color: var(--muted); font-weight: 300; }
@@ -192,6 +193,8 @@ main > .block { max-width: 76rem; margin-inline: auto; padding-block: clamp(1.75
 .svc-steps li::before { content: counter(st); position: absolute; left: 0; top: 0; width: 1.6rem; height: 1.6rem; border-radius: 50%; background: var(--accent); color: var(--accent-on); font-size: 0.85rem; display: grid; place-items: center; }
 .svc-steps li:not(:last-child)::after { content: ""; position: absolute; left: 0.78rem; top: 1.8rem; bottom: 0.2rem; width: 1.5px; background: var(--line); }
 .svc-steps b { font-weight: 500; }
+.svc-targets { padding-left: 1.3rem; display: grid; gap: 0.45rem; font-size: 0.95rem; font-weight: 300; margin-bottom: 2rem; }
+.svc-targets li::marker { color: var(--accent-ink); font-weight: 500; }
 .svc-steps span { color: var(--muted); font-weight: 300; }
 .svc-time { font-size: 0.95rem; background: var(--surface); border-radius: var(--r-md); padding: 0.8rem 1rem; }
 .svc-time b { font-weight: 500; color: var(--accent-ink); }
