@@ -23,7 +23,7 @@
       "research.lead": "ห้าแนวทางที่แล็บทำอยู่ ตั้งแต่ระดับยีนไปจนถึงในแปลงปลูก",
       "pubs.note": "รายการเต็มดูได้ที่", "pubs.all": "ดูผลงานทั้งหมด {n} เรื่อง", "pubs.count": "แสดง {n} จาก {total} เรื่อง", "pubs.n": "{n} เรื่อง", "pubs.none": "ไม่มีผลงานในช่วงปีที่เลือก", "pubs.from": "ตั้งแต่ปี", "pubs.to": "ถึงปี", "pubs.allYears": "ทุกปี", "pubs.last3": "3 ปีล่าสุด", "pubs.last5": "5 ปีล่าสุด", "pubs.back": "กลับหน้าแรก", "pubs.lead": "ผลงานตีพิมพ์ทั้งหมด เรียงจากใหม่ไปเก่า ชื่อของอาจารย์เป็นตัวหนา",
       "svc.note": "ติดต่อสอบถามรายละเอียด ระยะเวลา และค่าบริการก่อนส่งตัวอย่าง",
-      "svc.sample": "ตัวอย่างที่ส่ง", "svc.fees": "ค่าบริการและระยะเวลา", "svc.steps": "ขั้นตอนการวิเคราะห์", "svc.time": "ระยะเวลา", "svc.more": "ดูค่าบริการ ขั้นตอน และขอรับบริการ", "svc.back": "กลับหน้าแรก", "svc.moreBasic": "ดูรายละเอียดบริการ", "svc.pageLead": "เลือกบริการที่ต้องการเพื่อดูรายละเอียด ค่าบริการ และขั้นตอน", "svc.ask": "สอบถามรายละเอียด ระยะเวลา และค่าบริการก่อนส่งตัวอย่าง", "svc.askBtn": "สอบถามบริการนี้", "sf.open": "ขอรับบริการ", "sf.lead": "กรอกข้อมูลเพื่อขอรับบริการ อาจารย์จะติดต่อกลับทางอีเมลเพื่อยืนยันรายละเอียด ค่าบริการ และการส่งตัวอย่าง", "sf.org": "หน่วยงาน/สังกัด", "sf.qty": "จำนวนไอโซเลต", "sf.pkg": "รูปแบบบริการ", "sf.pick": "เลือกรูปแบบบริการ", "sf.msg": "รายละเอียดเพิ่มเติม", "sf.msgPh": "เช่น ชื่อหรือรหัสไอโซเลต ชนิดเชื้อเบื้องต้น วัตถุประสงค์ของการวิเคราะห์", "sf.send": "ส่งคำขอรับบริการ", "sf.sent": "ส่งคำขอแล้ว อาจารย์จะติดต่อกลับทางอีเมล", "sf.missing": "กรอกชื่อ อีเมล จำนวนไอโซเลต และเลือกรูปแบบบริการให้ครบ", "sf.svc": "บริการ", "svc.timeline": "ระยะเวลา:",
+      "svc.sample": "ตัวอย่างที่ส่ง", "svc.fees": "ค่าบริการและระยะเวลา", "svc.steps": "ขั้นตอนการวิเคราะห์", "svc.time": "ระยะเวลา", "svc.more": "ดูค่าบริการ ขั้นตอน และขอรับบริการ", "svc.back": "กลับหน้าแรก", "svc.moreBasic": "ดูรายละเอียดบริการ", "svc.pageLead": "เลือกบริการที่ต้องการเพื่อดูรายละเอียด ค่าบริการ และขั้นตอน", "svc.ask": "สอบถามรายละเอียด ระยะเวลา และค่าบริการก่อนส่งตัวอย่าง", "svc.askBtn": "สอบถามบริการนี้", "sf.open": "ขอรับบริการ", "sf.lead": "กรอกข้อมูลเพื่อขอรับบริการ อาจารย์จะติดต่อกลับทางอีเมลเพื่อยืนยันรายละเอียด ค่าบริการ และการส่งตัวอย่าง", "sf.org": "หน่วยงาน/สังกัด", "sf.qty": "จำนวนไอโซเลต", "sf.pkg": "รูปแบบบริการ", "sf.pick": "เลือกรูปแบบบริการ", "sf.msg": "รายละเอียดเพิ่มเติม", "sf.msgPh": "เช่น ชื่อหรือรหัสไอโซเลต ชนิดเชื้อเบื้องต้น วัตถุประสงค์ของการวิเคราะห์", "sf.send": "ส่งคำขอรับบริการ", "sf.sent": "ส่งคำขอแล้ว อาจารย์จะติดต่อกลับทางอีเมล", "sf.missing": "กรอกชื่อ อีเมล จำนวนไอโซเลต และเลือกรูปแบบบริการให้ครบ", "sf.svc": "บริการ", "sf.targets": "เชื้อสาเหตุโรคพืชที่ต้องการทดสอบ (เลือกได้มากกว่า 1 ชนิด)", "sf.noTarget": "เลือกเชื้อสาเหตุโรคพืชที่ต้องการทดสอบอย่างน้อย 1 ชนิด", "svc.timeline": "ระยะเวลา:",
       "contact.address": "ที่อยู่", "contact.email": "อีเมล",
       "contact.joinTitle": "มาทำวิจัยด้วยกัน", "contact.book": "นัดพบอาจารย์",
       "ct.title": "ติดต่อและนัดพบอาจารย์", "ct.lead": "ต้องการพบอาจารย์ที่ห้องปฏิบัติการ ให้จองเวลาจากปฏิทินด้านล่าง ระบบจะส่งอีเมลยืนยันให้ทันที ถ้ามีคำถามหรือเรื่องอื่น ส่งข้อความผ่านแบบฟอร์มได้เลย",
@@ -70,7 +70,7 @@
       "research.lead": "Five lines of work, from genes in a genome to plants in the field",
       "pubs.note": "Full list on", "pubs.all": "See all {n} publications", "pubs.count": "Showing {n} of {total}", "pubs.n": "{n} papers", "pubs.none": "No publications in the selected years", "pubs.from": "From", "pubs.to": "To", "pubs.allYears": "All years", "pubs.last3": "Last 3 years", "pubs.last5": "Last 5 years", "pubs.back": "Back to home", "pubs.lead": "All publications, newest first. The PI's name is in bold.",
       "svc.note": "Please ask about scope, turnaround, and fees before sending samples",
-      "svc.sample": "Send", "svc.fees": "Fees and turnaround", "svc.steps": "Workflow", "svc.time": "Turnaround", "svc.more": "Fees, workflow, and service request", "svc.back": "Back to home", "svc.moreBasic": "Service details", "svc.pageLead": "Choose a service to see its details, fees, and workflow.", "svc.ask": "Please ask about scope, turnaround, and fees before sending samples.", "svc.askBtn": "Ask about this service", "sf.open": "Request this service", "sf.lead": "Fill in the form to request the service. The PI will reply by email to confirm the details, fees, and sample submission.", "sf.org": "Organisation", "sf.qty": "Number of isolates", "sf.pkg": "Service option", "sf.pick": "Choose a service option", "sf.msg": "Additional details", "sf.msgPh": "e.g. isolate names or codes, presumptive identity, purpose of the analysis", "sf.send": "Send request", "sf.sent": "Request sent. The PI will reply by email.", "sf.missing": "Please enter your name, email, number of isolates, and service option.", "sf.svc": "Service", "svc.timeline": "Turnaround:",
+      "svc.sample": "Send", "svc.fees": "Fees and turnaround", "svc.steps": "Workflow", "svc.time": "Turnaround", "svc.more": "Fees, workflow, and service request", "svc.back": "Back to home", "svc.moreBasic": "Service details", "svc.pageLead": "Choose a service to see its details, fees, and workflow.", "svc.ask": "Please ask about scope, turnaround, and fees before sending samples.", "svc.askBtn": "Ask about this service", "sf.open": "Request this service", "sf.lead": "Fill in the form to request the service. The PI will reply by email to confirm the details, fees, and sample submission.", "sf.org": "Organisation", "sf.qty": "Number of isolates", "sf.pkg": "Service option", "sf.pick": "Choose a service option", "sf.msg": "Additional details", "sf.msgPh": "e.g. isolate names or codes, presumptive identity, purpose of the analysis", "sf.send": "Send request", "sf.sent": "Request sent. The PI will reply by email.", "sf.missing": "Please enter your name, email, number of isolates, and service option.", "sf.svc": "Service", "sf.targets": "Pathogens to test (choose one or more)", "sf.noTarget": "Please choose at least one pathogen to test.", "svc.timeline": "Turnaround:",
       "contact.address": "Address", "contact.email": "Email",
       "contact.joinTitle": "Do research with us", "contact.book": "Book a meeting",
       "ct.title": "Contact and appointments", "ct.lead": "To meet the PI at the lab, book a time in the calendar below and you will get a confirmation email right away. For anything else, send a message with the form.",
@@ -459,7 +459,7 @@
         var note = p.note ? '<small class="svc-note">' + (p.mail && s.email ? '<a href="mailto:' + esc(s.email) + '">' + esc(t(p.note)) + "</a>" : esc(t(p.note))) + "</small>" : "";
         return "<tr><th>" + rich(t(p.name)) + (p.time ? "<small>" + ui["svc.time"] + " " + esc(t(p.time)) + "</small>" : "") + note +
           "</th><td>" + [].concat(t(p.price)).map(esc).join("<br>") + (p.priceNote ? "<small>" + esc(t(p.priceNote)) + "</small>" : "") + "</td></tr>";
-      }).join("") + "</table>" + (v.feeNote ? '<p class="svc-feenote">' + esc(t(v.feeNote)) + "</p>" : "") + "</div>" : "";
+      }).join("") + "</table>" + (v.feeNote ? [].concat(t(v.feeNote)).map(function (n) { return '<p class="svc-feenote">' + rich(n) + "</p>"; }).join("") : "") + "</div>" : "";
     var st = v.steps ? '<div class="svc-sub"><h4>' + ui["svc.steps"] + '</h4><ol class="svc-steps">' + v.steps.map(function (x) {
         return "<li><b>" + rich(t(x.title)) + "</b><span>" + rich(t(x.body)) + "</span></li>";
       }).join("") + "</ol>" + (v.timeline ? '<p class="svc-time"><b>' + ui["svc.timeline"] + "</b> " + esc(t(v.timeline)) + "</p>" : "") + "</div>" : "";
@@ -504,15 +504,19 @@
   function svcForm(v) {
     var ui = UI[lang], id = "sf" + (++svcN);
     var opts = v.packages.filter(function (p) { return !p.addon; }).map(function (p) { return '<option value="' + esc(t(p.name)) + '">' + esc(t(p.name)) + "</option>"; }).join("");
-    return '<form class="contact-form svc-form" id="request" novalidate data-service="' + esc(t(v.title)) + '">' +
+    return '<form class="contact-form svc-form" id="request" novalidate data-service="' + esc(t(v.title)) + '"' + (v.qtyLabel ? ' data-qty="' + esc(t(v.qtyLabel)) + '"' : "") + '>' +
       "<h4>" + ui["sf.open"] + "</h4>" +
       '<p class="hint">' + ui["sf.lead"] + "</p>" +
       '<div class="field-row"><div class="field"><label for="' + id + 'n">' + ui["ct.fName"] + '</label><input id="' + id + 'n" name="name" type="text" autocomplete="name" required maxlength="100"></div>' +
       '<div class="field"><label for="' + id + 'e">' + ui["ct.fEmail"] + '</label><input id="' + id + 'e" name="email" type="email" autocomplete="email" required maxlength="120"></div></div>' +
       '<div class="field-row"><div class="field"><label for="' + id + 'o">' + ui["sf.org"] + '</label><input id="' + id + 'o" name="org" type="text" autocomplete="organization" maxlength="150"></div>' +
-      '<div class="field"><label for="' + id + 'q">' + ui["sf.qty"] + '</label><input id="' + id + 'q" name="qty" type="number" min="1" step="1" required></div></div>' +
+      '<div class="field"><label for="' + id + 'q">' + (v.qtyLabel ? esc(t(v.qtyLabel)) : ui["sf.qty"]) + '</label><input id="' + id + 'q" name="qty" type="number" min="1" step="1" required></div></div>' +
       '<div class="field"><label for="' + id + 'p">' + ui["sf.pkg"] + '</label><select id="' + id + 'p" name="pkg" required><option value="">' + ui["sf.pick"] + "</option>" + opts + "</select></div>" +
-      '<div class="field"><label for="' + id + 'm">' + ui["sf.msg"] + '</label><textarea id="' + id + 'm" name="message" rows="4" maxlength="3000" placeholder="' + ui["sf.msgPh"] + '"></textarea></div>' +
+      (v.targets ? '<fieldset class="field sf-targets"><legend>' + ui["sf.targets"] + '</legend>' + v.targets.items.map(function (x, k) {
+        var plain = t(x).replace(/\*/g, "");
+        return '<label class="sf-check"><input type="checkbox" name="target" value="' + esc(plain) + '"><span>' + rich(t(x)) + "</span></label>";
+      }).join("") + "</fieldset>" : "") +
+      '<div class="field"><label for="' + id + 'm">' + ui["sf.msg"] + '</label><textarea id="' + id + 'm" name="message" rows="4" maxlength="3000" placeholder="' + esc(v.formHint ? t(v.formHint) : ui["sf.msgPh"]) + '"></textarea></div>' +
       '<div class="hp" aria-hidden="true"><label>Website</label><input name="website" type="text" tabindex="-1" autocomplete="off"></div>' +
       '<div class="form-foot"><button class="pill solid" type="submit">' + ui["sf.send"] + '</button><p class="status" role="status" aria-live="polite"></p></div>' +
       "</form>";
@@ -528,10 +532,14 @@
           org = el.namedItem("org").value.trim(), qty = el.namedItem("qty").value.trim(),
           pkg = el.namedItem("pkg").value, note = el.namedItem("message").value.trim();
         if (!name || !email || !pkg || !qty || +qty < 1) return say("sf.missing");
+        var tboxes = f.querySelectorAll('input[name="target"]'), targets = [];
+        tboxes.forEach(function (c) { if (c.checked) targets.push(c.value); });
+        if (tboxes.length && !targets.length) return say("sf.noTarget");
         if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return say("ct.badEmail");
         if (el.namedItem("website").value) return say("ct.sent", true);
         var service = f.getAttribute("data-service");
-        var message = ui["sf.svc"] + ": " + service + "\n" + ui["sf.pkg"] + ": " + pkg + "\n" + ui["sf.qty"] + ": " + qty +
+        var message = ui["sf.svc"] + ": " + service + "\n" + ui["sf.pkg"] + ": " + pkg + "\n" + (f.getAttribute("data-qty") || ui["sf.qty"]) + ": " + qty +
+          (targets.length ? "\n" + ui["sf.targets"] + ":\n- " + targets.join("\n- ") : "") +
           "\n" + ui["sf.org"] + ": " + (org || "-") + (note ? "\n\n" + note : "");
         var v = { name: name, email: email, topic: "service", topicLabel: ui["ct.tService"] + ": " + service, message: message, website: "", lang: lang };
         var endpoint = data.site.contactFormEndpoint;

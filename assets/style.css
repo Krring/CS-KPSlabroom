@@ -182,6 +182,7 @@ main > .block { max-width: 76rem; margin-inline: auto; padding-block: clamp(1.75
 .svc-fees { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
 .svc-fees th, .svc-fees td { padding: 0.65rem 0; border-bottom: 1px solid var(--line); vertical-align: top; text-align: left; }
 .svc-fees th { font-weight: 300; padding-right: 1rem; }
+.svc-feenote + .svc-feenote { margin-top: 0.35rem; }
 .svc-feenote { margin-top: 0.7rem; font-size: 0.88rem; color: var(--muted); font-weight: 300; }
 .svc-fees small { display: block; font-size: 0.86rem; color: var(--muted); font-weight: 300; margin-top: 0.15rem; }
 .svc-fees td small { white-space: normal; }
@@ -364,3 +365,8 @@ main.sub { max-width: 76rem; margin-inline: auto; }
 .task-cta p:not(.t) { color: var(--muted); font-weight: 300; font-size: 0.97rem; }
 @media (max-width: 860px) { .tracker-box iframe { height: 900px; } }
 .task-links { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.sf-targets { border: 0; padding: 0; margin: 0; display: grid; gap: 0.5rem; }
+.sf-targets legend { font-size: 0.93rem; font-weight: 500; margin-bottom: 0.5rem; padding: 0; }
+.sf-check { display: flex; gap: 0.6rem; align-items: flex-start; font-size: 0.95rem; font-weight: 300; cursor: pointer; background: var(--paper); border: 1px solid var(--line); border-radius: 12px; padding: 0.55rem 0.8rem; }
+.sf-check input { margin-top: 0.35rem; accent-color: var(--accent); width: 1rem; height: 1rem; flex: none; }
+.sf-check:has(input:checked) { border-color: var(--accent); }

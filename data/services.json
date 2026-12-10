@@ -266,8 +266,8 @@
     "packages": [
       {
         "name": {
-          "th": "ทดสอบ dual culture 3 ซ้ำ (เชื้อปฏิปักษ์ 1 ไอโซเลต : เชื้อสาเหตุโรค 1 ชนิด)",
-          "en": "Dual culture assay in triplicate (one antagonist isolate : one pathogen)"
+          "th": "ทดสอบ dual culture 3 ซ้ำ ต่อคู่ทดสอบ (เชื้อปฏิปักษ์ 1 ไอโซเลต กับเชื้อสาเหตุโรค 1 ชนิด)",
+          "en": "Dual culture assay in triplicate, per test pair (one antagonist isolate with one pathogen)"
         },
         "time": {
           "th": "30 วัน",
@@ -280,8 +280,8 @@
       }
     ],
     "priceUnit": {
-      "th": "ต่อเชื้อปฏิปักษ์ 1 ไอโซเลต กับเชื้อสาเหตุโรค 1 ชนิด",
-      "en": "per antagonist isolate against one pathogen"
+      "th": "ราคาต่อคู่ทดสอบ",
+      "en": "price per test pair"
     },
     "targets": {
       "title": {
@@ -370,8 +370,24 @@
       "en": "Pure culture of the antagonist, cross-streaked"
     },
     "feeNote": {
-      "th": "หมายเหตุ: ค่าบริการไม่รวมค่าอำนวยการของมหาวิทยาลัย 15%",
-      "en": "Note: Fees do not include the university's 15% administrative fee."
+      "th": [
+        "คิดค่าบริการตามจำนวนคู่ทดสอบ เช่น 2 คู่ 2,000 บาท หรือเชื้อปฏิปักษ์ 1 ไอโซเลต ทดสอบกับเชื้อสาเหตุโรค 3 ชนิด = 3 คู่ 3,000 บาท",
+        "ผู้รับบริการต้องระบุคู่ทดสอบ ว่าเชื้อปฏิปักษ์แต่ละไอโซเลตจะทดสอบกับเชื้อสาเหตุโรคชนิดใด",
+        "หมายเหตุ: ค่าบริการไม่รวมค่าอำนวยการของมหาวิทยาลัย 15%"
+      ],
+      "en": [
+        "Fees are charged per test pair, e.g. two pairs cost 2,000 THB; one antagonist isolate tested against three pathogens is three pairs, 3,000 THB.",
+        "Please state which pathogens each antagonist isolate should be tested against.",
+        "Note: Fees do not include the university's 15% administrative fee."
+      ]
+    },
+    "formHint": {
+      "th": "ระบุคู่ทดสอบ เช่น ไอโซเลต A กับ Fusarium sp. และ Colletotrichum sp.; ไอโซเลต B กับ Phytophthora sp.",
+      "en": "List the test pairs, e.g. isolate A with Fusarium sp. and Colletotrichum sp.; isolate B with Phytophthora sp."
+    },
+    "qtyLabel": {
+      "th": "จำนวนคู่ทดสอบ",
+      "en": "Number of test pairs"
     }
   },
   {
