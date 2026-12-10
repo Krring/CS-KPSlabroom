@@ -45,5 +45,37 @@
   "taskTrackerUrl": "https://script.google.com/a/macros/ku.th/s/AKfycbwQo2ZRAamigypLjlZFefUDCRiJ1_3MoA0MgT3Bj4BiTjYbmvppBdZL4O42Tsh2-_C4/exec",
   "taskManualUrl": "https://docs.google.com/document/d/1B-hdHprAGEZRz2yQyZ-H5Ya4i5TkHQYLXQ7o-_xQF8U/view",
   "reportTemplateUrl": "files/Lab_Result_Report_Template.docx",
-  "contactFormEndpoint": "https://script.google.com/macros/s/AKfycbwD4-KfloI_7kVvbsK2H1h9kW-rMedKnqYogFzCYWqP0bXt2nUOS3335HoCitLLpFrW/exec"
+  "contactFormEndpoint": "https://script.google.com/macros/s/AKfycbwD4-KfloI_7kVvbsK2H1h9kW-rMedKnqYogFzCYWqP0bXt2nUOS3335HoCitLLpFrW/exec",
+  "serviceProcess": {
+    "title": {
+      "th": "ขั้นตอนการขอรับบริการ",
+      "en": "How to request a service"
+    },
+    "note": {
+      "th": "ห้องปฏิบัติการจะเริ่มดำเนินงานเมื่อได้รับชำระค่าบริการแล้วเท่านั้น ระยะเวลาดำเนินงานขึ้นอยู่กับแต่ละบริการ",
+      "en": "Work begins only after payment is received. Turnaround time depends on the service."
+    },
+    "steps": [
+      {
+        "th": "ติดต่อและคุยรายละเอียดของงาน",
+        "en": "Contact us and discuss the work"
+      },
+      {
+        "th": "ตกลงราคาค่าบริการ",
+        "en": "Agree on the fee"
+      },
+      {
+        "th": "ห้องปฏิบัติการออกใบแจ้งหนี้",
+        "en": "The laboratory issues an invoice"
+      },
+      {
+        "th": "ผู้รับบริการชำระเงิน และห้องปฏิบัติการออกใบเสร็จรับเงิน",
+        "en": "The client pays and the laboratory issues a receipt"
+      },
+      {
+        "th": "เริ่มดำเนินงานเมื่อได้รับชำระค่าบริการแล้ว",
+        "en": "Work begins once payment is received"
+      }
+    ]
+  }
 }

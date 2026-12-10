@@ -483,13 +483,16 @@
       return '<a class="svc-tab' + (on ? " on" : "") + '" role="tab" aria-selected="' + on + '" href="service.html?id=' + encodeURIComponent(x.id) + '" data-id="' + esc(x.id) + '">' + esc(t(x.title)) + "</a>";
     }).join("") + "</div>";
     var body = '<div class="svc-head"><h2>' + rich(t(v.title)) + badge(v) + "</h2><p>" + rich(t(v.body)) + "</p></div>";
+    body += "<!--proc-->";
     if (v.packages || v.steps) {
       body += svcDetail(v);
     } else {
       body += (v.sample ? '<div class="sample"><b>' + ui["svc.sample"] + "</b><span>" + esc(t(v.sample)) + "</span></div>" : "") +
         '<div class="svc-ask"><p>' + ui["svc.ask"] + '</p><a class="pill solid" href="contact.html#message">' + ui["svc.askBtn"] + "</a></div>";
     }
-    $("#svc-page").innerHTML = tabs + '<div class="svc-panel" role="tabpanel">' + body + "</div>";
+    var sp = data.site.serviceProcess, proc = sp ? '<div class="svc-proc"><h4>' + esc(t(sp.title)) + '</h4><ol>' + sp.steps.map(function (x) {
+        return "<li>" + esc(t(x)) + "</li>"; }).join("") + "</ol>" + (sp.note ? '<p class="svc-proc-note">' + esc(t(sp.note)) + "</p>" : "") + "</div>" : "";
+    $("#svc-page").innerHTML = tabs + '<div class="svc-panel" role="tabpanel">' + body.replace("<!--proc-->", proc) + "</div>";
     document.querySelectorAll(".svc-tab").forEach(function (a) {
       a.addEventListener("click", function (ev) {
         ev.preventDefault();
