@@ -309,3 +309,12 @@ main.sub { max-width: 76rem; margin-inline: auto; }
 .kb-cat-full ul { grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr)); column-gap: 2rem; }
 .kb-empty .pill { margin-top: 0.75rem; }
 .person[hidden] { display: none; }
+
+/* Student task tracker (tasks.html, lab-members.html) */
+.tracker-box iframe { height: 820px; }
+.task-cta { display: flex; gap: 1rem; align-items: center; flex-wrap: wrap; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-md); padding: 1.25rem 1.5rem; margin-bottom: 1.25rem; }
+.task-cta svg { width: 32px; height: 32px; flex: none; fill: none; stroke: var(--accent-ink); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.task-cta > div { flex: 1 1 16rem; }
+.task-cta .t { font-weight: 600; margin-bottom: 0.2rem; }
+.task-cta p:not(.t) { color: var(--muted); font-weight: 300; font-size: 0.97rem; }
+@media (max-width: 860px) { .tracker-box iframe { height: 900px; } }

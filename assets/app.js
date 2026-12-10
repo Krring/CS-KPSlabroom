@@ -7,6 +7,15 @@
       "nav.services": "บริการ", "nav.servicesLong": "บริการตรวจวิเคราะห์",
       "nav.news": "ข่าว", "nav.newsLong": "ข่าวและกิจกรรม", "nav.contact": "ติดต่อ",
       "nav.portal": "สำหรับสมาชิกแล็บ",
+      "tasks.title": "ติดตามงานของนิสิต", "tasks.back": "กลับคลังความรู้", "tasks.lead": "บันทึกงานที่อาจารย์มอบหมาย ระบุวันที่เริ่มทำและกำหนดเสร็จ และอัปเดตสถานะงานของตนเอง",
+      "tasks.accessTitle": "เข้าสู่ระบบด้วยบัญชี @ku.th", "tasks.accessBody": "นิสิตแต่ละคนเห็นและแก้ไขได้เฉพาะงานของตนเอง ถ้ากรอบด้านล่างว่างหรือขึ้นหน้าเข้าสู่ระบบที่ใช้งานไม่ได้ ให้กด “เปิดในหน้าต่างใหม่” ถ้าขึ้นข้อความว่ายังไม่ได้ลงทะเบียน ให้แจ้งอาจารย์",
+      "tasks.openNew": "เปิดในหน้าต่างใหม่", "tasks.howTitle": "วิธีใช้",
+      "tasks.how1": "เมื่อได้รับมอบหมายงาน ให้กด “+ เพิ่มงาน” และบันทึกภายในวันเดียวกัน",
+      "tasks.how2": "ระบุวันที่เริ่มทำและกำหนดเสร็จที่ทำได้จริง",
+      "tasks.how3": "อัปเดตสถานะเมื่อเริ่มทำ ส่งตรวจ หรือทำเสร็จ และแนบลิงก์ผลงาน",
+      "tasks.how4": "กดที่การ์ดงานเพื่อแก้ไข และอ่านความเห็นของอาจารย์",
+      "tasks.ctaTitle": "ติดตามงานของนิสิต", "tasks.ctaBody": "บันทึกงานที่ได้รับมอบหมาย ดูกำหนดส่ง และอัปเดตสถานะงานของตนเอง", "tasks.ctaBtn": "เปิดระบบติดตามงาน",
+      "tasks.none": "ยังไม่ได้ตั้งค่าระบบติดตามงาน",
       "kb.title": "คลังความรู้สำหรับสมาชิกแล็บ", "kb.lead": "คู่มือการทำงานในแล็บ แยกตามหมวด กดชื่อเรื่องเพื่อเปิดเอกสาร",
       "kb.accessTitle": "เปิดได้เฉพาะสมาชิกแล็บ", "kb.accessBody": "เอกสารเปิดได้เฉพาะบัญชี Google ที่อาจารย์เพิ่มสิทธิ์ให้ ถ้าเปิดแล้วเจอหน้าขอสิทธิ์เข้าถึง ให้ตรวจว่าเข้าสู่ระบบด้วยบัญชีที่แจ้งอาจารย์ไว้ หรือติดต่ออาจารย์",
       "kb.soon": "กำลังจัดทำ", "kb.n": "{n} เรื่อง", "kb.searchLabel": "ค้นหาในคลังความรู้", "kb.placeholder": "ค้นหา เช่น autoclave, กลีเซอรอล, เชื้อรา, Streptomyces", "kb.found": "พบ {n} เรื่องจาก \u201c{q}\u201d", "kb.total": "ทั้งหมด {n} เรื่อง ใน {c} หมวด", "kb.noneTitle": "ไม่พบเรื่องที่ค้นหา", "kb.noneBody": "ลองคำอื่น ใช้คำสั้นลง หรือค้นเป็นภาษาอังกฤษ ถ้าหัวข้อที่ต้องการยังไม่มีในคลังความรู้ แจ้งอาจารย์ได้", "kb.clear": "ล้างคำค้น", "kb.more": "ดูทั้งหมด {n} เรื่อง", "kb.moreHits": "ดูผลทั้งหมด {n} เรื่องในหมวดนี้", "kb.backAll": "คลังความรู้ทั้งหมด", "kb.searchAll": "ค้นหาในทุกหมวด", "kb.catLead": "เอกสารทุกเรื่องในหมวดนี้ กดชื่อเรื่องเพื่อเปิดเอกสาร", "kb.catPlaceholder": "ค้นหาในหมวด{c}", "kb.catTotal": "ทั้งหมด {n} เรื่องในหมวดนี้", "kb.cats": "หมวด", "kb.folder": "เปิดโฟลเดอร์ทั้งหมดใน Google Drive",
@@ -45,6 +54,15 @@
       "nav.services": "Services", "nav.servicesLong": "Analytical services",
       "nav.news": "News", "nav.newsLong": "News and events", "nav.contact": "Contact",
       "nav.portal": "Lab members",
+      "tasks.title": "Student task tracker", "tasks.back": "Back to the knowledge base", "tasks.lead": "Record tasks assigned by the PI, set start and target completion dates, and update the status of your own tasks.",
+      "tasks.accessTitle": "Sign in with your @ku.th account", "tasks.accessBody": "Each student sees and edits only their own tasks. If the frame below is blank or shows a sign-in page that does not work, select “Open in a new window”. If it says your account is not registered, contact the PI.",
+      "tasks.openNew": "Open in a new window", "tasks.howTitle": "How to use",
+      "tasks.how1": "When you are assigned a task, select “+ เพิ่มงาน” (Add task) and record it on the same day.",
+      "tasks.how2": "Set a start date and a realistic target completion date.",
+      "tasks.how3": "Update the status when you start, submit for review, or finish, and attach a link to your work.",
+      "tasks.how4": "Select a task card to edit it and to read the PI's comments.",
+      "tasks.ctaTitle": "Student task tracker", "tasks.ctaBody": "Record assigned tasks, check due dates, and update the status of your own tasks.", "tasks.ctaBtn": "Open the task tracker",
+      "tasks.none": "The task tracker has not been set up yet.",
       "kb.title": "Knowledge base for lab members", "kb.lead": "Lab guides grouped by topic. Select a title to open the document.",
       "kb.accessTitle": "Lab members only", "kb.accessBody": "Documents open only for Google accounts the PI has granted access. If you see an access request page, check that you are signed in with the account you gave the PI, or contact the PI.",
       "kb.soon": "In preparation", "kb.n": "{n} topics", "kb.searchLabel": "Search the knowledge base", "kb.placeholder": "Search, e.g. autoclave, glycerol, fungi, Streptomyces", "kb.found": "{n} found for \u201c{q}\u201d", "kb.total": "{n} topics in {c} categories", "kb.noneTitle": "Nothing matches your search", "kb.noneBody": "Try another word, a shorter word, or Thai. If the topic is not in the knowledge base yet, let the PI know.", "kb.clear": "Clear search", "kb.more": "See all {n} topics", "kb.moreHits": "See all {n} matches in this category", "kb.backAll": "All categories", "kb.searchAll": "Search all categories", "kb.catLead": "Every document in this category. Select a title to open it.", "kb.catPlaceholder": "Search in {c}", "kb.catTotal": "{n} topics in this category", "kb.cats": "Categories", "kb.folder": "Open the full folder in Google Drive",
@@ -160,6 +178,7 @@
     if ($("#pub-full")) { renderFull(); return; }
     if ($("#contact-page")) { renderContact(); return; }
     if ($("#kb-page")) { renderKb(); return; }
+    if ($("#tasks-page")) { renderTasks(); return; }
     if ($("#members-page")) { renderMembers(true); return; }
     $("#research-list").innerHTML = data.research.map(function (r, i) {
       return '<article class="tile"><svg class="glyph" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
@@ -268,6 +287,23 @@
     var open = $("#booking-open");
     if (open) { open.hidden = !link; if (link) open.href = link; }
     $("#ct-email").textContent = s.email;
+  }
+
+  function renderTasks() {
+    var ui = UI[lang], url = data.site.taskTrackerUrl;
+    var box = $("#tasks-box"), open = $("#tasks-open");
+    document.title = ui["tasks.title"] + " | " + ui.short;
+    if (!url || isPlaceholder(url)) {
+      box.innerHTML = '<div class="booking-empty"><p class="t">' + esc(ui["tasks.none"]) + "</p></div>";
+      open.hidden = true;
+      return;
+    }
+    if (box.getAttribute("data-key") !== url) {
+      box.setAttribute("data-key", url);
+      box.innerHTML = '<iframe src="' + esc(url) + '" title="Student task tracker" loading="lazy"></iframe>';
+    }
+    open.hidden = false;
+    open.href = url;
   }
 
   var KB_ICONS = {
