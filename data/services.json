@@ -1,5 +1,6 @@
 [
   {
+    "id": "16s-rrna",
     "title": {
       "th": "ระบุชนิดแบคทีเรียด้วยลำดับเบส 16S rRNA",
       "en": "Bacterial identification by 16S rRNA gene sequencing"
@@ -15,36 +16,7 @@
     "example": true
   },
   {
-    "title": {
-      "th": "ทดสอบการยับยั้งเชื้อสาเหตุโรคพืช",
-      "en": "Antagonism testing against plant pathogens"
-    },
-    "body": {
-      "th": "ทดสอบด้วยวิธี dual culture บนจานอาหาร และรายงานเปอร์เซ็นต์การยับยั้งการเจริญของเส้นใย",
-      "en": "Dual-culture plate assays reporting percentage inhibition of mycelial growth."
-    },
-    "sample": {
-      "th": "เชื้อปฏิปักษ์และเชื้อสาเหตุโรค",
-      "en": "Antagonist and pathogen cultures"
-    },
-    "example": true
-  },
-  {
-    "title": {
-      "th": "ทดสอบคุณสมบัติส่งเสริมการเจริญเติบโตของพืช",
-      "en": "Plant growth-promoting trait assays"
-    },
-    "body": {
-      "th": "ตรวจการสร้าง IAA (Indole-3-acetic acid) ไซเดอโรฟอร์ และการละลายฟอสเฟต",
-      "en": "Indole-3-acetic acid (IAA) production, siderophore production, and phosphate solubilisation."
-    },
-    "sample": {
-      "th": "เชื้อบริสุทธิ์",
-      "en": "Pure culture"
-    },
-    "example": true
-  },
-  {
+    "id": "wgs",
     "title": {
       "th": "หาลำดับเบสและวิเคราะห์จีโนมทั้งหมดของแบคทีเรีย",
       "en": "Bacterial whole-genome sequencing and analysis"
@@ -70,30 +42,22 @@
       },
       {
         "name": {
-          "th": "2. สกัดดีเอ็นเออย่างเดียว: แบคทีเรียแกรมลบ",
-          "en": "2. DNA extraction only: Gram-negative bacteria"
+          "th": "2. สกัดดีเอ็นเออย่างเดียว",
+          "en": "2. DNA extraction only"
         },
         "time": {
           "th": "15–30 วัน",
           "en": "15–30 days"
         },
         "price": {
-          "th": "1,500 บาท",
-          "en": "1,500 THB"
-        }
-      },
-      {
-        "name": {
-          "th": "2. สกัดดีเอ็นเออย่างเดียว: แบคทีเรียแกรมบวก",
-          "en": "2. DNA extraction only: Gram-positive bacteria"
-        },
-        "time": {
-          "th": "15–30 วัน",
-          "en": "15–30 days"
-        },
-        "price": {
-          "th": "2,000 บาท",
-          "en": "2,000 THB"
+          "th": [
+            "แกรมลบ 1,500 บาท",
+            "แกรมบวก 2,000 บาท"
+          ],
+          "en": [
+            "Gram-negative 1,500 THB",
+            "Gram-positive 2,000 THB"
+          ]
         }
       },
       {
@@ -189,6 +153,42 @@
     "sample": {
       "th": "เชื้อบริสุทธิ์ หรือไฟล์ลำดับเบส (สำหรับการวิเคราะห์ข้อมูลอย่างเดียว)",
       "en": "Pure culture, or sequencing read files (analysis only)"
+    },
+    "feeNote": {
+      "th": "หมายเหตุ: ราคาในข้อ 1, 2 และ 3 ไม่รวมค่าอำนวยการของมหาวิทยาลัย 15%",
+      "en": "Note: Prices for options 1, 2, and 3 do not include the university's 15% administrative fee."
     }
+  },
+  {
+    "id": "antagonism",
+    "title": {
+      "th": "ทดสอบการยับยั้งเชื้อสาเหตุโรคพืช",
+      "en": "Antagonism testing against plant pathogens"
+    },
+    "body": {
+      "th": "ทดสอบด้วยวิธี dual culture บนจานอาหาร และรายงานเปอร์เซ็นต์การยับยั้งการเจริญของเส้นใย",
+      "en": "Dual-culture plate assays reporting percentage inhibition of mycelial growth."
+    },
+    "sample": {
+      "th": "เชื้อปฏิปักษ์และเชื้อสาเหตุโรค",
+      "en": "Antagonist and pathogen cultures"
+    },
+    "example": true
+  },
+  {
+    "id": "pgp-traits",
+    "title": {
+      "th": "ทดสอบคุณสมบัติส่งเสริมการเจริญเติบโตของพืช",
+      "en": "Plant growth-promoting trait assays"
+    },
+    "body": {
+      "th": "ตรวจการสร้าง IAA (Indole-3-acetic acid) ไซเดอโรฟอร์ และการละลายฟอสเฟต",
+      "en": "Indole-3-acetic acid (IAA) production, siderophore production, and phosphate solubilisation."
+    },
+    "sample": {
+      "th": "เชื้อบริสุทธิ์",
+      "en": "Pure culture"
+    },
+    "example": true
   }
 ]

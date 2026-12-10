@@ -150,17 +150,29 @@ main > .block { max-width: 76rem; margin-inline: auto; padding-block: clamp(1.75
 .svc { padding-block: 1.25rem 2rem; border-top: 1px solid var(--ink); display: grid; gap: 0.6rem; align-content: start; }
 .svc h3 { font-size: 1.15rem; font-weight: 500; line-height: 1.5; }
 .svc p { color: var(--muted); font-size: 0.97rem; font-weight: 300; }
-.svc .sample { margin-top: 0.3rem; font-size: 0.9rem; display: flex; gap: 0.6rem; align-items: baseline; }
-.svc .sample b { font-weight: 500; color: var(--accent-ink); white-space: nowrap; }
-.svc .sample span { color: var(--muted); font-weight: 300; }
-.svc.wide { grid-column: 1 / -1; }
+.svc .sample, #svc-page .sample { margin-top: 0.3rem; font-size: 0.9rem; display: flex; gap: 0.6rem; align-items: baseline; }
+.svc .sample b, #svc-page .sample b { font-weight: 500; color: var(--accent-ink); white-space: nowrap; }
+.svc .sample span, #svc-page .sample span { color: var(--muted); font-weight: 300; }
+.svc-more { margin-top: 0.4rem; font-size: 0.95rem; font-weight: 500; color: var(--accent-ink); text-decoration: none; }
+.svc-more:hover { text-decoration: underline; }
+#svc-page .svc-detail { margin-top: 2rem; }
+.svc-tabs { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1.5rem 0 2rem; }
+.svc-tab { text-decoration: none; color: var(--ink); border: 1px solid var(--line); border-radius: 999px; padding: 0.5rem 1rem; font-size: 0.95rem; line-height: 1.4; }
+.svc-tab:hover { border-color: var(--accent); }
+.svc-tab.on { background: var(--accent); border-color: var(--accent); color: var(--accent-on); font-weight: 500; }
+.svc-panel { border-top: 1px solid var(--ink); padding-top: 1.5rem; }
+.svc-head h2 { font-size: clamp(1.4rem, 2.4vw, 1.9rem); font-weight: 400; line-height: 1.4; }
+.svc-head p { color: var(--muted); font-weight: 300; max-width: 52rem; margin-top: 0.5rem; }
+#svc-page .sample { margin-top: 1rem; }
+.svc-ask { margin-top: 1.5rem; background: var(--surface); border-radius: var(--r-md); padding: 1.25rem 1.5rem; display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; justify-content: space-between; }
+.svc-ask p { color: var(--muted); font-weight: 300; }
 .svc-detail { display: grid; grid-template-columns: 1fr; grid-template-areas: "a" "b" "c"; gap: 2rem; margin-top: 0.6rem; align-items: start; }
 .svc-a { grid-area: a; display: grid; gap: 1rem; }
 .svc-b { grid-area: b; }
 .svc-c { grid-area: c; }
 @media (min-width: 900px) {
   .svc-detail { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-areas: "a b" "c b"; gap: 2rem 3rem; }
-  .svc-fees td small { white-space: nowrap; }
+  .svc-detail .svc-fees td small { white-space: nowrap; }
 }
 .svc-form h4 { font-size: 1.15rem; font-weight: 500; margin: 0; }
 .svc-form .hint { margin-top: -0.4rem; }
@@ -169,6 +181,7 @@ main > .block { max-width: 76rem; margin-inline: auto; padding-block: clamp(1.75
 .svc-fees { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
 .svc-fees th, .svc-fees td { padding: 0.65rem 0; border-bottom: 1px solid var(--line); vertical-align: top; text-align: left; }
 .svc-fees th { font-weight: 300; padding-right: 1rem; }
+.svc-feenote { margin-top: 0.7rem; font-size: 0.88rem; color: var(--muted); font-weight: 300; }
 .svc-fees small { display: block; font-size: 0.86rem; color: var(--muted); font-weight: 300; margin-top: 0.15rem; }
 .svc-fees td small { white-space: normal; }
 .svc-fees td { min-width: 6.5rem; }

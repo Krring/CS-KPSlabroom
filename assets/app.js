@@ -23,7 +23,7 @@
       "research.lead": "ห้าแนวทางที่แล็บทำอยู่ ตั้งแต่ระดับยีนไปจนถึงในแปลงปลูก",
       "pubs.note": "รายการเต็มดูได้ที่", "pubs.all": "ดูผลงานทั้งหมด {n} เรื่อง", "pubs.count": "แสดง {n} จาก {total} เรื่อง", "pubs.n": "{n} เรื่อง", "pubs.none": "ไม่มีผลงานในช่วงปีที่เลือก", "pubs.from": "ตั้งแต่ปี", "pubs.to": "ถึงปี", "pubs.allYears": "ทุกปี", "pubs.last3": "3 ปีล่าสุด", "pubs.last5": "5 ปีล่าสุด", "pubs.back": "กลับหน้าแรก", "pubs.lead": "ผลงานตีพิมพ์ทั้งหมด เรียงจากใหม่ไปเก่า ชื่อของอาจารย์เป็นตัวหนา",
       "svc.note": "ติดต่อสอบถามรายละเอียด ระยะเวลา และค่าบริการก่อนส่งตัวอย่าง",
-      "svc.sample": "ตัวอย่างที่ส่ง", "svc.fees": "ค่าบริการและระยะเวลา", "svc.steps": "ขั้นตอนการวิเคราะห์", "svc.time": "ระยะเวลา", "sf.open": "ขอรับบริการ", "sf.lead": "กรอกข้อมูลเพื่อขอรับบริการ อาจารย์จะติดต่อกลับทางอีเมลเพื่อยืนยันรายละเอียด ค่าบริการ และการส่งตัวอย่าง", "sf.org": "หน่วยงาน/สังกัด", "sf.qty": "จำนวนไอโซเลต", "sf.pkg": "รูปแบบบริการ", "sf.pick": "เลือกรูปแบบบริการ", "sf.msg": "รายละเอียดเพิ่มเติม", "sf.msgPh": "เช่น ชื่อหรือรหัสไอโซเลต ชนิดเชื้อเบื้องต้น วัตถุประสงค์ของการวิเคราะห์", "sf.send": "ส่งคำขอรับบริการ", "sf.sent": "ส่งคำขอแล้ว อาจารย์จะติดต่อกลับทางอีเมล", "sf.missing": "กรอกชื่อ อีเมล จำนวนไอโซเลต และเลือกรูปแบบบริการให้ครบ", "sf.svc": "บริการ", "svc.timeline": "ระยะเวลา:",
+      "svc.sample": "ตัวอย่างที่ส่ง", "svc.fees": "ค่าบริการและระยะเวลา", "svc.steps": "ขั้นตอนการวิเคราะห์", "svc.time": "ระยะเวลา", "svc.more": "ดูค่าบริการ ขั้นตอน และขอรับบริการ", "svc.back": "กลับหน้าแรก", "svc.moreBasic": "ดูรายละเอียดบริการ", "svc.pageLead": "เลือกบริการที่ต้องการเพื่อดูรายละเอียด ค่าบริการ และขั้นตอน", "svc.ask": "สอบถามรายละเอียด ระยะเวลา และค่าบริการก่อนส่งตัวอย่าง", "svc.askBtn": "สอบถามบริการนี้", "sf.open": "ขอรับบริการ", "sf.lead": "กรอกข้อมูลเพื่อขอรับบริการ อาจารย์จะติดต่อกลับทางอีเมลเพื่อยืนยันรายละเอียด ค่าบริการ และการส่งตัวอย่าง", "sf.org": "หน่วยงาน/สังกัด", "sf.qty": "จำนวนไอโซเลต", "sf.pkg": "รูปแบบบริการ", "sf.pick": "เลือกรูปแบบบริการ", "sf.msg": "รายละเอียดเพิ่มเติม", "sf.msgPh": "เช่น ชื่อหรือรหัสไอโซเลต ชนิดเชื้อเบื้องต้น วัตถุประสงค์ของการวิเคราะห์", "sf.send": "ส่งคำขอรับบริการ", "sf.sent": "ส่งคำขอแล้ว อาจารย์จะติดต่อกลับทางอีเมล", "sf.missing": "กรอกชื่อ อีเมล จำนวนไอโซเลต และเลือกรูปแบบบริการให้ครบ", "sf.svc": "บริการ", "svc.timeline": "ระยะเวลา:",
       "contact.address": "ที่อยู่", "contact.email": "อีเมล",
       "contact.joinTitle": "มาทำวิจัยด้วยกัน", "contact.book": "นัดพบอาจารย์",
       "ct.title": "ติดต่อและนัดพบอาจารย์", "ct.lead": "ต้องการพบอาจารย์ที่ห้องปฏิบัติการ ให้จองเวลาจากปฏิทินด้านล่าง ระบบจะส่งอีเมลยืนยันให้ทันที ถ้ามีคำถามหรือเรื่องอื่น ส่งข้อความผ่านแบบฟอร์มได้เลย",
@@ -70,7 +70,7 @@
       "research.lead": "Five lines of work, from genes in a genome to plants in the field",
       "pubs.note": "Full list on", "pubs.all": "See all {n} publications", "pubs.count": "Showing {n} of {total}", "pubs.n": "{n} papers", "pubs.none": "No publications in the selected years", "pubs.from": "From", "pubs.to": "To", "pubs.allYears": "All years", "pubs.last3": "Last 3 years", "pubs.last5": "Last 5 years", "pubs.back": "Back to home", "pubs.lead": "All publications, newest first. The PI's name is in bold.",
       "svc.note": "Please ask about scope, turnaround, and fees before sending samples",
-      "svc.sample": "Send", "svc.fees": "Fees and turnaround", "svc.steps": "Workflow", "svc.time": "Turnaround", "sf.open": "Request this service", "sf.lead": "Fill in the form to request the service. The PI will reply by email to confirm the details, fees, and sample submission.", "sf.org": "Organisation", "sf.qty": "Number of isolates", "sf.pkg": "Service option", "sf.pick": "Choose a service option", "sf.msg": "Additional details", "sf.msgPh": "e.g. isolate names or codes, presumptive identity, purpose of the analysis", "sf.send": "Send request", "sf.sent": "Request sent. The PI will reply by email.", "sf.missing": "Please enter your name, email, number of isolates, and service option.", "sf.svc": "Service", "svc.timeline": "Turnaround:",
+      "svc.sample": "Send", "svc.fees": "Fees and turnaround", "svc.steps": "Workflow", "svc.time": "Turnaround", "svc.more": "Fees, workflow, and service request", "svc.back": "Back to home", "svc.moreBasic": "Service details", "svc.pageLead": "Choose a service to see its details, fees, and workflow.", "svc.ask": "Please ask about scope, turnaround, and fees before sending samples.", "svc.askBtn": "Ask about this service", "sf.open": "Request this service", "sf.lead": "Fill in the form to request the service. The PI will reply by email to confirm the details, fees, and sample submission.", "sf.org": "Organisation", "sf.qty": "Number of isolates", "sf.pkg": "Service option", "sf.pick": "Choose a service option", "sf.msg": "Additional details", "sf.msgPh": "e.g. isolate names or codes, presumptive identity, purpose of the analysis", "sf.send": "Send request", "sf.sent": "Request sent. The PI will reply by email.", "sf.missing": "Please enter your name, email, number of isolates, and service option.", "sf.svc": "Service", "svc.timeline": "Turnaround:",
       "contact.address": "Address", "contact.email": "Email",
       "contact.joinTitle": "Do research with us", "contact.book": "Book a meeting",
       "ct.title": "Contact and appointments", "ct.lead": "To meet the PI at the lab, book a time in the calendar below and you will get a confirmation email right away. For anything else, send a message with the form.",
@@ -179,6 +179,7 @@
     if ($("#contact-page")) { renderContact(); return; }
     if ($("#kb-page")) { renderKb(); return; }
     if ($("#tasks-page")) { renderTasks(); return; }
+    if ($("#svc-page")) { renderService(); return; }
     if ($("#members-page")) { renderMembers(true); return; }
     $("#research-list").innerHTML = data.research.map(function (r, i) {
       return '<article class="tile"><svg class="glyph" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
@@ -197,25 +198,10 @@
     }
 
     $("#service-list").innerHTML = data.services.map(function (v) {
-      var wide = v.packages || v.steps;
-      var pk = v.packages ? '<div class="svc-sub"><h4>' + ui["svc.fees"] + (v.priceUnit ? ' <small>(' + esc(t(v.priceUnit)) + ")</small>" : "") +
-        '</h4><table class="svc-fees">' + v.packages.map(function (p) {
-          var note = p.note ? '<small class="svc-note">' + (p.mail && s.email ? '<a href="mailto:' + esc(s.email) + '">' + esc(t(p.note)) + "</a>" : esc(t(p.note))) + "</small>" : "";
-          return "<tr><th>" + esc(t(p.name)) + (p.time ? '<small>' + ui["svc.time"] + " " + esc(t(p.time)) + "</small>" : "") + note +
-            "</th><td>" + esc(t(p.price)) + (p.priceNote ? "<small>" + esc(t(p.priceNote)) + "</small>" : "") + "</td></tr>";
-        }).join("") + "</table></div>" : "";
-      var st = v.steps ? '<div class="svc-sub"><h4>' + ui["svc.steps"] + '</h4><ol class="svc-steps">' + v.steps.map(function (x) {
-          return "<li><b>" + esc(t(x.title)) + "</b><span>" + esc(t(x.body)) + "</span></li>";
-        }).join("") + "</ol>" + (v.timeline ? '<p class="svc-time"><b>' + ui["svc.timeline"] + "</b> " + esc(t(v.timeline)) + "</p>" : "") + "</div>" : "";
       var smp = v.sample ? '<div class="sample"><b>' + ui["svc.sample"] + "</b><span>" + esc(t(v.sample)) + "</span></div>" : "";
-      if (wide) {
-        return '<article class="svc wide"><h3>' + esc(t(v.title)) + badge(v) + "</h3><p>" + esc(t(v.body)) + "</p>" +
-          '<div class="svc-detail"><div class="svc-a">' + pk + smp + '</div><div class="svc-b">' + st + "</div>" +
-          (v.packages ? '<div class="svc-c">' + svcForm(v) + "</div>" : "") + "</div></article>";
-      }
-      return '<article class="svc"><h3>' + esc(t(v.title)) + badge(v) + "</h3><p>" + esc(t(v.body)) + "</p>" + smp + "</article>";
+      var more = v.id ? '<a class="svc-more" href="service.html?id=' + encodeURIComponent(v.id) + '">' + ui[v.packages ? "svc.more" : "svc.moreBasic"] + " &rarr;</a>" : "";
+      return '<article class="svc"><h3>' + esc(t(v.title)) + badge(v) + "</h3><p>" + esc(t(v.body)) + "</p>" + smp + more + "</article>";
     }).join("");
-    wireSvcForms();
 
     var fmt;
     try { fmt = new Intl.DateTimeFormat(lang === "th" ? "th-TH" : "en-GB", { day: "numeric", month: "long", year: "numeric" }); } catch (e) {}
@@ -465,6 +451,52 @@
       var r = document.createRange(); r.selectNodeContents($("#ct-email"));
       var sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(r);
     }
+  }
+  function svcDetail(v) {
+    var ui = UI[lang], s = data.site;
+    var pk = v.packages ? '<div class="svc-sub"><h4>' + ui["svc.fees"] + (v.priceUnit ? ' <small>(' + esc(t(v.priceUnit)) + ")</small>" : "") +
+      '</h4><table class="svc-fees">' + v.packages.map(function (p) {
+        var note = p.note ? '<small class="svc-note">' + (p.mail && s.email ? '<a href="mailto:' + esc(s.email) + '">' + esc(t(p.note)) + "</a>" : esc(t(p.note))) + "</small>" : "";
+        return "<tr><th>" + esc(t(p.name)) + (p.time ? "<small>" + ui["svc.time"] + " " + esc(t(p.time)) + "</small>" : "") + note +
+          "</th><td>" + [].concat(t(p.price)).map(esc).join("<br>") + (p.priceNote ? "<small>" + esc(t(p.priceNote)) + "</small>" : "") + "</td></tr>";
+      }).join("") + "</table>" + (v.feeNote ? '<p class="svc-feenote">' + esc(t(v.feeNote)) + "</p>" : "") + "</div>" : "";
+    var st = v.steps ? '<div class="svc-sub"><h4>' + ui["svc.steps"] + '</h4><ol class="svc-steps">' + v.steps.map(function (x) {
+        return "<li><b>" + esc(t(x.title)) + "</b><span>" + esc(t(x.body)) + "</span></li>";
+      }).join("") + "</ol>" + (v.timeline ? '<p class="svc-time"><b>' + ui["svc.timeline"] + "</b> " + esc(t(v.timeline)) + "</p>" : "") + "</div>" : "";
+    var smp = v.sample ? '<div class="sample"><b>' + ui["svc.sample"] + "</b><span>" + esc(t(v.sample)) + "</span></div>" : "";
+    return '<div class="svc-detail"><div class="svc-a">' + pk + smp + '</div><div class="svc-b">' + st + "</div>" +
+      (v.packages ? '<div class="svc-c">' + svcForm(v) + "</div>" : "") + "</div>";
+  }
+  var svcSel = null;
+  function renderService() {
+    var ui = UI[lang], list = data.services.filter(function (x) { return x.id; });
+    if (svcSel === null) svcSel = kbParam("id");
+    var v = null;
+    list.forEach(function (x) { if (x.id === svcSel) v = x; });
+    if (!v) { v = list[0]; svcSel = v ? v.id : ""; }
+    if (!v) { $("#svc-page").innerHTML = "<p>" + ui.empty + "</p>"; return; }
+    document.title = t(v.title) + " | Microbiome and Biocontrol Lab";
+    var tabs = '<div class="svc-tabs" role="tablist" aria-label="' + esc(ui["nav.servicesLong"]) + '">' + list.map(function (x) {
+      var on = x.id === v.id;
+      return '<a class="svc-tab' + (on ? " on" : "") + '" role="tab" aria-selected="' + on + '" href="service.html?id=' + encodeURIComponent(x.id) + '" data-id="' + esc(x.id) + '">' + esc(t(x.title)) + "</a>";
+    }).join("") + "</div>";
+    var body = '<div class="svc-head"><h2>' + esc(t(v.title)) + badge(v) + "</h2><p>" + esc(t(v.body)) + "</p></div>";
+    if (v.packages || v.steps) {
+      body += svcDetail(v);
+    } else {
+      body += (v.sample ? '<div class="sample"><b>' + ui["svc.sample"] + "</b><span>" + esc(t(v.sample)) + "</span></div>" : "") +
+        '<div class="svc-ask"><p>' + ui["svc.ask"] + '</p><a class="pill solid" href="contact.html#message">' + ui["svc.askBtn"] + "</a></div>";
+    }
+    $("#svc-page").innerHTML = tabs + '<div class="svc-panel" role="tabpanel">' + body + "</div>";
+    document.querySelectorAll(".svc-tab").forEach(function (a) {
+      a.addEventListener("click", function (ev) {
+        ev.preventDefault();
+        svcSel = a.getAttribute("data-id");
+        try { history.replaceState(null, "", "service.html?id=" + encodeURIComponent(svcSel)); } catch (e) {}
+        renderService();
+      });
+    });
+    wireSvcForms();
   }
   var svcN = 0;
   function svcForm(v) {
