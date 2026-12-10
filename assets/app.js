@@ -501,7 +501,7 @@
   var svcN = 0;
   function svcForm(v) {
     var ui = UI[lang], id = "sf" + (++svcN);
-    var opts = v.packages.map(function (p) { return '<option value="' + esc(t(p.name)) + '">' + esc(t(p.name)) + "</option>"; }).join("");
+    var opts = v.packages.filter(function (p) { return !p.addon; }).map(function (p) { return '<option value="' + esc(t(p.name)) + '">' + esc(t(p.name)) + "</option>"; }).join("");
     return '<form class="contact-form svc-form" id="request" novalidate data-service="' + esc(t(v.title)) + '">' +
       "<h4>" + ui["sf.open"] + "</h4>" +
       '<p class="hint">' + ui["sf.lead"] + "</p>" +

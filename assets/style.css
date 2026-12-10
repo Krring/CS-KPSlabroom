@@ -172,7 +172,7 @@ main > .block { max-width: 76rem; margin-inline: auto; padding-block: clamp(1.75
 .svc-c { grid-area: c; }
 @media (min-width: 900px) {
   .svc-detail { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-areas: "a b" "c b"; gap: 2rem 3rem; }
-  .svc-detail .svc-fees td small { white-space: nowrap; }
+  .svc-fees td { width: 14.5rem; }
 }
 .svc-form h4 { font-size: 1.15rem; font-weight: 500; margin: 0; }
 .svc-form .hint { margin-top: -0.4rem; }

@@ -2,18 +2,112 @@
   {
     "id": "16s-rrna",
     "title": {
-      "th": "ระบุชนิดแบคทีเรียด้วยลำดับเบส 16S rRNA",
-      "en": "Bacterial identification by 16S rRNA gene sequencing"
+      "th": "ระบุชนิดแบคทีเรียด้วยลำดับเบสยีน 16S rRNA และสร้างแผนภูมิต้นไม้วิวัฒนาการ",
+      "en": "Bacterial identification by 16S rRNA gene sequence analysis and phylogenetic tree construction"
     },
     "body": {
-      "th": "สกัดดีเอ็นเอ เพิ่มปริมาณยีน 16S rRNA (16S ribosomal RNA) ส่งหาลำดับเบส และเทียบกับฐานข้อมูลอ้างอิง",
-      "en": "DNA extraction, 16S ribosomal RNA gene amplification and sequencing, and comparison against type-strain databases."
+      "th": "บริการวิเคราะห์ข้อมูลลำดับเบสยีน 16S rRNA (16S ribosomal RNA) จากการหาลำดับเบสแบบแซงเกอร์ (Sanger sequencing) ตั้งแต่ประกอบลำดับเบสจากสาย forward และ reverse เปรียบเทียบกับฐานข้อมูล NCBI (National Center for Biotechnology Information) และ EzBioCloud ไปจนถึงสร้างแผนภูมิต้นไม้วิวัฒนาการ (phylogenetic tree) บริการนี้รับเฉพาะการวิเคราะห์ข้อมูล ผู้รับบริการส่งไฟล์ข้อมูลดิบมาเอง",
+      "en": "Analysis of 16S ribosomal RNA (16S rRNA) gene sequences obtained by Sanger sequencing: assembly of forward and reverse reads, comparison with the NCBI (National Center for Biotechnology Information) and EzBioCloud databases, and phylogenetic tree construction. This is a data-analysis service; clients supply the raw sequencing data."
     },
+    "packages": [
+      {
+        "name": {
+          "th": "วิเคราะห์ข้อมูลและสร้างแผนภูมิต้นไม้วิวัฒนาการ 1 วิธี (เลือก NJ, ML หรือ MP)",
+          "en": "Sequence analysis and one phylogenetic tree (NJ, ML, or MP)"
+        },
+        "time": {
+          "th": "15–30 วัน",
+          "en": "15–30 days"
+        },
+        "price": {
+          "th": "2,000 บาท",
+          "en": "2,000 THB"
+        },
+        "priceNote": {
+          "th": "ไอโซเลตถัดไปในแผนภูมิเดียวกัน ไอโซเลตละ 1,000 บาท",
+          "en": "1,000 THB per additional isolate in the same tree"
+        }
+      },
+      {
+        "name": {
+          "th": "สร้างแผนภูมิต้นไม้ด้วยวิธีอื่นเพิ่ม (NJ, ML หรือ MP)",
+          "en": "Additional tree-building methods (NJ, ML, or MP)"
+        },
+        "price": {
+          "th": "วิธีละ 500 บาท",
+          "en": "500 THB per method"
+        },
+        "addon": true,
+        "priceNote": {
+          "th": "ครบ 3 วิธี เพิ่ม 1,000 บาท",
+          "en": "All three methods: +1,000 THB"
+        }
+      }
+    ],
+    "priceUnit": {
+      "th": "ราคาต่อไอโซเลต",
+      "en": "price per isolate"
+    },
+    "feeNote": {
+      "th": "หมายเหตุ: ค่าบริการไม่รวมค่าอำนวยการของมหาวิทยาลัย 15%",
+      "en": "Note: Fees do not include the university's 15% administrative fee."
+    },
+    "steps": [
+      {
+        "title": {
+          "th": "รับไฟล์ข้อมูลดิบ",
+          "en": "Raw data submission"
+        },
+        "body": {
+          "th": "ผู้รับบริการส่งไฟล์ข้อมูลดิบจากการหาลำดับเบสแบบแซงเกอร์ ทั้งสาย forward และ reverse",
+          "en": "The client sends the raw Sanger sequencing data for both forward and reverse reads."
+        }
+      },
+      {
+        "title": {
+          "th": "ประกอบลำดับเบส",
+          "en": "Sequence assembly"
+        },
+        "body": {
+          "th": "ประกอบลำดับเบสจากสาย forward และ reverse เป็นลำดับเบสยีน 16S rRNA (assembly)",
+          "en": "Forward and reverse reads are assembled into a 16S rRNA gene sequence."
+        }
+      },
+      {
+        "title": {
+          "th": "เปรียบเทียบกับฐานข้อมูล",
+          "en": "Database comparison"
+        },
+        "body": {
+          "th": "เปรียบเทียบลำดับเบสกับฐานข้อมูล NCBI และ EzBioCloud เพื่อระบุชนิดของแบคทีเรีย",
+          "en": "The sequence is compared with the NCBI and EzBioCloud databases to identify the bacterium."
+        }
+      },
+      {
+        "title": {
+          "th": "สร้างแผนภูมิต้นไม้วิวัฒนาการ",
+          "en": "Phylogenetic tree construction"
+        },
+        "body": {
+          "th": "สร้างแผนภูมิต้นไม้ด้วยวิธีที่ผู้รับบริการเลือก ได้แก่ Neighbor-Joining (NJ), Maximum Likelihood (ML) หรือ Maximum Parsimony (MP)",
+          "en": "A tree is built with the method chosen by the client: neighbor-joining (NJ), maximum likelihood (ML), or maximum parsimony (MP)."
+        }
+      },
+      {
+        "title": {
+          "th": "ส่งมอบผล",
+          "en": "Deliverables"
+        },
+        "body": {
+          "th": "รายงานผลการวิเคราะห์ ไฟล์ลำดับเบสที่ประกอบแล้ว (assembled sequence) ในรูปแบบ FASTA และภาพแผนภูมิต้นไม้วิวัฒนาการที่พร้อมใช้ในงานตีพิมพ์ พร้อมคำบรรยายภาพ (caption)",
+          "en": "An analysis report, the assembled sequence in FASTA format, and a publication-ready phylogenetic tree figure with its caption."
+        }
+      }
+    ],
     "sample": {
-      "th": "เชื้อบริสุทธิ์บนจานอาหาร",
-      "en": "Pure culture on a plate"
-    },
-    "example": true
+      "th": "ไฟล์ข้อมูลดิบจากการหาลำดับเบสแบบแซงเกอร์ ทั้งสาย forward และ reverse",
+      "en": "Raw Sanger sequencing data, forward and reverse reads"
+    }
   },
   {
     "id": "wgs",
