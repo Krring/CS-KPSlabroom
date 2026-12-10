@@ -23,7 +23,7 @@
       "research.lead": "ห้าแนวทางที่แล็บทำอยู่ ตั้งแต่ระดับยีนไปจนถึงในแปลงปลูก",
       "pubs.note": "รายการเต็มดูได้ที่", "pubs.all": "ดูผลงานทั้งหมด {n} เรื่อง", "pubs.count": "แสดง {n} จาก {total} เรื่อง", "pubs.n": "{n} เรื่อง", "pubs.none": "ไม่มีผลงานในช่วงปีที่เลือก", "pubs.from": "ตั้งแต่ปี", "pubs.to": "ถึงปี", "pubs.allYears": "ทุกปี", "pubs.last3": "3 ปีล่าสุด", "pubs.last5": "5 ปีล่าสุด", "pubs.back": "กลับหน้าแรก", "pubs.lead": "ผลงานตีพิมพ์ทั้งหมด เรียงจากใหม่ไปเก่า ชื่อของอาจารย์เป็นตัวหนา",
       "svc.note": "ติดต่อสอบถามรายละเอียด ระยะเวลา และค่าบริการก่อนส่งตัวอย่าง",
-      "svc.sample": "ตัวอย่างที่ส่ง",
+      "svc.sample": "ตัวอย่างที่ส่ง", "svc.fees": "ค่าบริการและระยะเวลา", "svc.steps": "ขั้นตอนการวิเคราะห์", "svc.time": "ระยะเวลา", "sf.open": "ขอรับบริการ", "sf.lead": "กรอกข้อมูลเพื่อขอรับบริการ อาจารย์จะติดต่อกลับทางอีเมลเพื่อยืนยันรายละเอียด ค่าบริการ และการส่งตัวอย่าง", "sf.org": "หน่วยงาน/สังกัด", "sf.qty": "จำนวนไอโซเลต", "sf.pkg": "รูปแบบบริการ", "sf.pick": "เลือกรูปแบบบริการ", "sf.msg": "รายละเอียดเพิ่มเติม", "sf.msgPh": "เช่น ชื่อหรือรหัสไอโซเลต ชนิดเชื้อเบื้องต้น วัตถุประสงค์ของการวิเคราะห์", "sf.send": "ส่งคำขอรับบริการ", "sf.sent": "ส่งคำขอแล้ว อาจารย์จะติดต่อกลับทางอีเมล", "sf.missing": "กรอกชื่อ อีเมล จำนวนไอโซเลต และเลือกรูปแบบบริการให้ครบ", "sf.svc": "บริการ", "svc.timeline": "ระยะเวลา:",
       "contact.address": "ที่อยู่", "contact.email": "อีเมล",
       "contact.joinTitle": "มาทำวิจัยด้วยกัน", "contact.book": "นัดพบอาจารย์",
       "ct.title": "ติดต่อและนัดพบอาจารย์", "ct.lead": "ต้องการพบอาจารย์ที่ห้องปฏิบัติการ ให้จองเวลาจากปฏิทินด้านล่าง ระบบจะส่งอีเมลยืนยันให้ทันที ถ้ามีคำถามหรือเรื่องอื่น ส่งข้อความผ่านแบบฟอร์มได้เลย",
@@ -70,7 +70,7 @@
       "research.lead": "Five lines of work, from genes in a genome to plants in the field",
       "pubs.note": "Full list on", "pubs.all": "See all {n} publications", "pubs.count": "Showing {n} of {total}", "pubs.n": "{n} papers", "pubs.none": "No publications in the selected years", "pubs.from": "From", "pubs.to": "To", "pubs.allYears": "All years", "pubs.last3": "Last 3 years", "pubs.last5": "Last 5 years", "pubs.back": "Back to home", "pubs.lead": "All publications, newest first. The PI's name is in bold.",
       "svc.note": "Please ask about scope, turnaround, and fees before sending samples",
-      "svc.sample": "Send",
+      "svc.sample": "Send", "svc.fees": "Fees and turnaround", "svc.steps": "Workflow", "svc.time": "Turnaround", "sf.open": "Request this service", "sf.lead": "Fill in the form to request the service. The PI will reply by email to confirm the details, fees, and sample submission.", "sf.org": "Organisation", "sf.qty": "Number of isolates", "sf.pkg": "Service option", "sf.pick": "Choose a service option", "sf.msg": "Additional details", "sf.msgPh": "e.g. isolate names or codes, presumptive identity, purpose of the analysis", "sf.send": "Send request", "sf.sent": "Request sent. The PI will reply by email.", "sf.missing": "Please enter your name, email, number of isolates, and service option.", "sf.svc": "Service", "svc.timeline": "Turnaround:",
       "contact.address": "Address", "contact.email": "Email",
       "contact.joinTitle": "Do research with us", "contact.book": "Book a meeting",
       "ct.title": "Contact and appointments", "ct.lead": "To meet the PI at the lab, book a time in the calendar below and you will get a confirmation email right away. For anything else, send a message with the form.",
@@ -197,9 +197,25 @@
     }
 
     $("#service-list").innerHTML = data.services.map(function (v) {
-      return '<article class="svc"><h3>' + esc(t(v.title)) + badge(v) + "</h3><p>" + esc(t(v.body)) + "</p>" +
-        (v.sample ? '<div class="sample"><b>' + ui["svc.sample"] + "</b><span>" + esc(t(v.sample)) + "</span></div>" : "") + "</article>";
+      var wide = v.packages || v.steps;
+      var pk = v.packages ? '<div class="svc-sub"><h4>' + ui["svc.fees"] + (v.priceUnit ? ' <small>(' + esc(t(v.priceUnit)) + ")</small>" : "") +
+        '</h4><table class="svc-fees">' + v.packages.map(function (p) {
+          var note = p.note ? '<small class="svc-note">' + (p.mail && s.email ? '<a href="mailto:' + esc(s.email) + '">' + esc(t(p.note)) + "</a>" : esc(t(p.note))) + "</small>" : "";
+          return "<tr><th>" + esc(t(p.name)) + (p.time ? '<small>' + ui["svc.time"] + " " + esc(t(p.time)) + "</small>" : "") + note +
+            "</th><td>" + esc(t(p.price)) + (p.priceNote ? "<small>" + esc(t(p.priceNote)) + "</small>" : "") + "</td></tr>";
+        }).join("") + "</table></div>" : "";
+      var st = v.steps ? '<div class="svc-sub"><h4>' + ui["svc.steps"] + '</h4><ol class="svc-steps">' + v.steps.map(function (x) {
+          return "<li><b>" + esc(t(x.title)) + "</b><span>" + esc(t(x.body)) + "</span></li>";
+        }).join("") + "</ol>" + (v.timeline ? '<p class="svc-time"><b>' + ui["svc.timeline"] + "</b> " + esc(t(v.timeline)) + "</p>" : "") + "</div>" : "";
+      var smp = v.sample ? '<div class="sample"><b>' + ui["svc.sample"] + "</b><span>" + esc(t(v.sample)) + "</span></div>" : "";
+      if (wide) {
+        return '<article class="svc wide"><h3>' + esc(t(v.title)) + badge(v) + "</h3><p>" + esc(t(v.body)) + "</p>" +
+          '<div class="svc-detail"><div class="svc-a">' + pk + smp + '</div><div class="svc-b">' + st + "</div>" +
+          (v.packages ? '<div class="svc-c">' + svcForm(v) + "</div>" : "") + "</div></article>";
+      }
+      return '<article class="svc"><h3>' + esc(t(v.title)) + badge(v) + "</h3><p>" + esc(t(v.body)) + "</p>" + smp + "</article>";
     }).join("");
+    wireSvcForms();
 
     var fmt;
     try { fmt = new Intl.DateTimeFormat(lang === "th" ? "th-TH" : "en-GB", { day: "numeric", month: "long", year: "numeric" }); } catch (e) {}
@@ -449,6 +465,55 @@
       var r = document.createRange(); r.selectNodeContents($("#ct-email"));
       var sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(r);
     }
+  }
+  var svcN = 0;
+  function svcForm(v) {
+    var ui = UI[lang], id = "sf" + (++svcN);
+    var opts = v.packages.map(function (p) { return '<option value="' + esc(t(p.name)) + '">' + esc(t(p.name)) + "</option>"; }).join("");
+    return '<form class="contact-form svc-form" id="request" novalidate data-service="' + esc(t(v.title)) + '">' +
+      "<h4>" + ui["sf.open"] + "</h4>" +
+      '<p class="hint">' + ui["sf.lead"] + "</p>" +
+      '<div class="field-row"><div class="field"><label for="' + id + 'n">' + ui["ct.fName"] + '</label><input id="' + id + 'n" name="name" type="text" autocomplete="name" required maxlength="100"></div>' +
+      '<div class="field"><label for="' + id + 'e">' + ui["ct.fEmail"] + '</label><input id="' + id + 'e" name="email" type="email" autocomplete="email" required maxlength="120"></div></div>' +
+      '<div class="field-row"><div class="field"><label for="' + id + 'o">' + ui["sf.org"] + '</label><input id="' + id + 'o" name="org" type="text" autocomplete="organization" maxlength="150"></div>' +
+      '<div class="field"><label for="' + id + 'q">' + ui["sf.qty"] + '</label><input id="' + id + 'q" name="qty" type="number" min="1" step="1" required></div></div>' +
+      '<div class="field"><label for="' + id + 'p">' + ui["sf.pkg"] + '</label><select id="' + id + 'p" name="pkg" required><option value="">' + ui["sf.pick"] + "</option>" + opts + "</select></div>" +
+      '<div class="field"><label for="' + id + 'm">' + ui["sf.msg"] + '</label><textarea id="' + id + 'm" name="message" rows="4" maxlength="3000" placeholder="' + ui["sf.msgPh"] + '"></textarea></div>' +
+      '<div class="hp" aria-hidden="true"><label>Website</label><input name="website" type="text" tabindex="-1" autocomplete="off"></div>' +
+      '<div class="form-foot"><button class="pill solid" type="submit">' + ui["sf.send"] + '</button><p class="status" role="status" aria-live="polite"></p></div>' +
+      "</form>";
+  }
+  function wireSvcForms() {
+    document.querySelectorAll(".svc-form").forEach(function (f) {
+      var status = f.querySelector(".status"), btn = f.querySelector("button[type=submit]");
+      function say(k, ok) { status.textContent = UI[lang][k]; status.className = "status " + (ok ? "ok" : "bad"); }
+      f.addEventListener("submit", function (ev) {
+        ev.preventDefault();
+        var el = f.elements, ui = UI[lang];
+        var name = el.namedItem("name").value.trim(), email = el.namedItem("email").value.trim(),
+          org = el.namedItem("org").value.trim(), qty = el.namedItem("qty").value.trim(),
+          pkg = el.namedItem("pkg").value, note = el.namedItem("message").value.trim();
+        if (!name || !email || !pkg || !qty || +qty < 1) return say("sf.missing");
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return say("ct.badEmail");
+        if (el.namedItem("website").value) return say("ct.sent", true);
+        var service = f.getAttribute("data-service");
+        var message = ui["sf.svc"] + ": " + service + "\n" + ui["sf.pkg"] + ": " + pkg + "\n" + ui["sf.qty"] + ": " + qty +
+          "\n" + ui["sf.org"] + ": " + (org || "-") + (note ? "\n\n" + note : "");
+        var v = { name: name, email: email, topic: "service", topicLabel: ui["ct.tService"] + ": " + service, message: message, website: "", lang: lang };
+        var endpoint = data.site.contactFormEndpoint;
+        if (!endpoint || isPlaceholder(endpoint)) {
+          location.href = "mailto:" + data.site.email + "?subject=" + encodeURIComponent("[" + v.topicLabel + "] " + name) +
+            "&body=" + encodeURIComponent(message + "\n\n— " + name + " <" + email + ">");
+          return say("ct.mailApp", true);
+        }
+        btn.disabled = true; status.className = "status"; status.textContent = ui["ct.sending"];
+        fetch(endpoint, { method: "POST", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(v) })
+          .then(function (r) { return r.json(); })
+          .then(function (res) { if (res && res.ok) { f.reset(); say("sf.sent", true); } else { say("ct.err"); } })
+          .catch(function () { say("ct.err"); })
+          .then(function () { btn.disabled = false; });
+      });
+    });
   }
   function wireForm() {
     var f = $("#contact-form"); if (!f) return;

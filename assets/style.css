@@ -153,6 +153,35 @@ main > .block { max-width: 76rem; margin-inline: auto; padding-block: clamp(1.75
 .svc .sample { margin-top: 0.3rem; font-size: 0.9rem; display: flex; gap: 0.6rem; align-items: baseline; }
 .svc .sample b { font-weight: 500; color: var(--accent-ink); white-space: nowrap; }
 .svc .sample span { color: var(--muted); font-weight: 300; }
+.svc.wide { grid-column: 1 / -1; }
+.svc-detail { display: grid; grid-template-columns: 1fr; grid-template-areas: "a" "b" "c"; gap: 2rem; margin-top: 0.6rem; align-items: start; }
+.svc-a { grid-area: a; display: grid; gap: 1rem; }
+.svc-b { grid-area: b; }
+.svc-c { grid-area: c; }
+@media (min-width: 900px) {
+  .svc-detail { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-areas: "a b" "c b"; gap: 2rem 3rem; }
+  .svc-fees td small { white-space: nowrap; }
+}
+.svc-form h4 { font-size: 1.15rem; font-weight: 500; margin: 0; }
+.svc-form .hint { margin-top: -0.4rem; }
+.svc-sub h4 { font-size: 1rem; font-weight: 500; margin-bottom: 0.6rem; }
+.svc-sub h4 small { color: var(--muted); font-weight: 300; font-size: 0.88rem; }
+.svc-fees { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.svc-fees th, .svc-fees td { padding: 0.65rem 0; border-bottom: 1px solid var(--line); vertical-align: top; text-align: left; }
+.svc-fees th { font-weight: 300; padding-right: 1rem; }
+.svc-fees small { display: block; font-size: 0.86rem; color: var(--muted); font-weight: 300; margin-top: 0.15rem; }
+.svc-fees td small { white-space: normal; }
+.svc-fees td { min-width: 6.5rem; }
+.svc-fees small.svc-note a { color: var(--accent-ink); }
+.svc-fees td { font-weight: 500; color: var(--accent-ink); text-align: right; }
+.svc-steps { list-style: none; counter-reset: st; display: grid; gap: 0; }
+.svc-steps li { counter-increment: st; position: relative; padding: 0 0 1rem 2.4rem; display: grid; gap: 0.15rem; font-size: 0.95rem; }
+.svc-steps li::before { content: counter(st); position: absolute; left: 0; top: 0; width: 1.6rem; height: 1.6rem; border-radius: 50%; background: var(--accent); color: var(--accent-on); font-size: 0.85rem; display: grid; place-items: center; }
+.svc-steps li:not(:last-child)::after { content: ""; position: absolute; left: 0.78rem; top: 1.8rem; bottom: 0.2rem; width: 1.5px; background: var(--line); }
+.svc-steps b { font-weight: 500; }
+.svc-steps span { color: var(--muted); font-weight: 300; }
+.svc-time { font-size: 0.95rem; background: var(--surface); border-radius: var(--r-md); padding: 0.8rem 1rem; }
+.svc-time b { font-weight: 500; color: var(--accent-ink); }
 
 /* News */
 .news { display: grid; grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr)); gap: 12px; }
