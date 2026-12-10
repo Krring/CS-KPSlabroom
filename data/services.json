@@ -107,6 +107,39 @@
     "sample": {
       "th": "ไฟล์ข้อมูลดิบจากการหาลำดับเบสแบบแซงเกอร์ ทั้งสาย forward และ reverse",
       "en": "Raw Sanger sequencing data, forward and reverse reads"
+    },
+    "choices": {
+      "label": {
+        "th": "วิธีสร้างแผนภูมิต้นไม้วิวัฒนาการ (เลือกอย่างน้อย 1 วิธี)",
+        "en": "Tree-building methods (choose at least one)"
+      },
+      "hint": {
+        "th": "วิธีแรกรวมในราคาแพ็กเกจ วิธีที่เพิ่มคิดวิธีละ 500 บาท",
+        "en": "The first method is included; each additional method is 500 THB."
+      },
+      "extra": {
+        "th": "วิธีที่เพิ่ม {n} วิธี คิดเพิ่ม {x} บาท",
+        "en": "{n} additional method(s): +{x} THB"
+      },
+      "extraEach": 500,
+      "missing": {
+        "th": "เลือกวิธีสร้างแผนภูมิต้นไม้อย่างน้อย 1 วิธี",
+        "en": "Please choose at least one tree-building method."
+      },
+      "items": [
+        {
+          "th": "Neighbor-Joining (NJ)",
+          "en": "Neighbor-joining (NJ)"
+        },
+        {
+          "th": "Maximum Likelihood (ML)",
+          "en": "Maximum likelihood (ML)"
+        },
+        {
+          "th": "Maximum Parsimony (MP)",
+          "en": "Maximum parsimony (MP)"
+        }
+      ]
     }
   },
   {

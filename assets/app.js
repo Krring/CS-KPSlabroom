@@ -507,7 +507,8 @@
   function svcForm(v) {
     var ui = UI[lang], id = "sf" + (++svcN);
     var opts = v.packages.filter(function (p) { return !p.addon; }).map(function (p) { return '<option value="' + esc(t(p.name)) + '">' + esc(t(p.name)) + "</option>"; }).join("");
-    return '<form class="contact-form svc-form" id="request" novalidate data-service="' + esc(t(v.title)) + '"' + (v.qtyLabel ? ' data-qty="' + esc(t(v.qtyLabel)) + '"' : "") + '>' +
+    return '<form class="contact-form svc-form" id="request" novalidate data-service="' + esc(t(v.title)) + '"' + (v.qtyLabel ? ' data-qty="' + esc(t(v.qtyLabel)) + '"' : "") +
+      (v.choices ? ' data-choice-label="' + esc(t(v.choices.label)) + '" data-choice-missing="' + esc(t(v.choices.missing)) + '" data-choice-extra="' + esc(t(v.choices.extra || "")) + '" data-choice-each="' + (v.choices.extraEach || 0) + '"' : "") + '>' +
       "<h4>" + ui["sf.open"] + "</h4>" +
       '<p class="hint">' + ui["sf.lead"] + "</p>" +
       '<div class="field-row"><div class="field"><label for="' + id + 'n">' + ui["ct.fName"] + '</label><input id="' + id + 'n" name="name" type="text" autocomplete="name" required maxlength="100"></div>' +
@@ -519,6 +520,10 @@
         var plain = t(x).replace(/\*/g, "");
         return '<label class="sf-check"><input type="checkbox" name="target" value="' + esc(plain) + '"><span>' + rich(t(x)) + "</span></label>";
       }).join("") + "</fieldset>" : "") +
+      (v.choices ? '<fieldset class="field sf-targets sf-choices"><legend>' + esc(t(v.choices.label)) + '</legend>' +
+        (v.choices.hint ? '<p class="sf-hint">' + esc(t(v.choices.hint)) + "</p>" : "") + v.choices.items.map(function (x) {
+        return '<label class="sf-check"><input type="checkbox" name="choice" value="' + esc(t(x)) + '"><span>' + esc(t(x)) + "</span></label>";
+      }).join("") + '<p class="sf-extra" aria-live="polite"></p></fieldset>' : "") +
       '<div class="field"><label for="' + id + 'm">' + ui["sf.msg"] + '</label><textarea id="' + id + 'm" name="message" rows="4" maxlength="3000" placeholder="' + esc(v.formHint ? t(v.formHint) : ui["sf.msgPh"]) + '"></textarea></div>' +
       '<div class="hp" aria-hidden="true"><label>Website</label><input name="website" type="text" tabindex="-1" autocomplete="off"></div>' +
       '<div class="form-foot"><button class="pill solid" type="submit">' + ui["sf.send"] + '</button><p class="status" role="status" aria-live="polite"></p></div>' +
@@ -526,6 +531,14 @@
   }
   function wireSvcForms() {
     document.querySelectorAll(".svc-form").forEach(function (f) {
+      var extra = f.querySelector(".sf-extra");
+      if (extra) f.querySelectorAll('input[name="choice"]').forEach(function (c) {
+        c.addEventListener("change", function () {
+          var n = f.querySelectorAll('input[name="choice"]:checked').length - 1, each = +f.getAttribute("data-choice-each");
+          var st = f.querySelector(".status"); if (st && st.className.indexOf("bad") > -1) { st.textContent = ""; st.className = "status"; }
+          extra.textContent = n > 0 ? f.getAttribute("data-choice-extra").replace("{n}", n).replace("{x}", (n * each).toLocaleString("en-US")) : "";
+        });
+      });
       var status = f.querySelector(".status"), btn = f.querySelector("button[type=submit]");
       function say(k, ok) { status.textContent = UI[lang][k]; status.className = "status " + (ok ? "ok" : "bad"); }
       f.addEventListener("submit", function (ev) {
@@ -538,11 +551,15 @@
         var tboxes = f.querySelectorAll('input[name="target"]'), targets = [];
         tboxes.forEach(function (c) { if (c.checked) targets.push(c.value); });
         if (tboxes.length && !targets.length) return say("sf.noTarget");
+        var cboxes = f.querySelectorAll('input[name="choice"]'), choices = [];
+        cboxes.forEach(function (c) { if (c.checked) choices.push(c.value); });
+        if (cboxes.length && !choices.length) { status.textContent = f.getAttribute("data-choice-missing"); status.className = "status bad"; return; }
         if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return say("ct.badEmail");
         if (el.namedItem("website").value) return say("ct.sent", true);
         var service = f.getAttribute("data-service");
         var message = ui["sf.svc"] + ": " + service + "\n" + ui["sf.pkg"] + ": " + pkg + "\n" + (f.getAttribute("data-qty") || ui["sf.qty"]) + ": " + qty +
           (targets.length ? "\n" + ui["sf.targets"] + ":\n- " + targets.join("\n- ") : "") +
+          (choices.length ? "\n" + f.getAttribute("data-choice-label") + ": " + choices.join(", ") : "") +
           "\n" + ui["sf.org"] + ": " + (org || "-") + (note ? "\n\n" + note : "");
         var v = { name: name, email: email, topic: "service", topicLabel: ui["ct.tService"] + ": " + service, message: message, website: "", lang: lang };
         var endpoint = data.site.contactFormEndpoint;

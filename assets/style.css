@@ -163,7 +163,7 @@ main > .block { max-width: 76rem; margin-inline: auto; padding-block: clamp(1.75
 .svc-tab.on { background: var(--accent); border-color: var(--accent); color: var(--accent-on); font-weight: 500; }
 .svc-panel { border-top: 1px solid var(--ink); padding-top: 1.5rem; }
 .svc-head h2 { font-size: clamp(1.4rem, 2.4vw, 1.9rem); font-weight: 400; line-height: 1.4; }
-.svc-head p { color: var(--muted); font-weight: 300; max-width: 52rem; margin-top: 0.5rem; }
+.svc-head p { color: var(--muted); font-weight: 300; max-width: none; margin-top: 0.5rem; }
 #svc-page .sample { margin-top: 1rem; }
 .svc-ask { margin-top: 1.5rem; background: var(--surface); border-radius: var(--r-md); padding: 1.25rem 1.5rem; display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; justify-content: space-between; }
 .svc-ask p { color: var(--muted); font-weight: 300; }
@@ -376,3 +376,6 @@ main.sub { max-width: 76rem; margin-inline: auto; }
 .svc-proc li { counter-increment: sp; display: flex; gap: 0.6rem; align-items: flex-start; font-size: 0.93rem; font-weight: 300; line-height: 1.55; }
 .svc-proc li::before { content: counter(sp); flex: none; width: 1.5rem; height: 1.5rem; border-radius: 50%; border: 1.5px solid var(--accent); color: var(--accent-ink); font-size: 0.8rem; font-weight: 500; display: grid; place-items: center; margin-top: 0.05rem; }
 .svc-proc-note { margin-top: 0.9rem; font-size: 0.93rem; font-weight: 500; color: var(--accent-ink); }
+.sf-hint { font-size: 0.88rem; color: var(--muted); font-weight: 300; margin: -0.2rem 0 0.2rem; }
+.sf-extra { font-size: 0.9rem; color: var(--accent-ink); font-weight: 500; min-height: 0; }
+.sf-extra:empty { display: none; }
