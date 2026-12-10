@@ -95,8 +95,8 @@
           "en": "Genomic DNA extraction"
         },
         "body": {
-          "th": "สกัดดีเอ็นเอจากเชื้อบริสุทธิ์ด้วยวิธีฟีนอล-คลอโรฟอร์ม (phenol-chloroform)",
-          "en": "DNA is extracted from a pure culture by the phenol-chloroform method."
+          "th": "สกัดดีเอ็นเอจากเชื้อบริสุทธิ์ด้วยวิธีฟีนอล-คลอโรฟอร์ม (phenol-chloroform) และส่งตรวจวิเคราะห์ความบริสุทธิ์ของดีเอ็นเอจีโนมก่อนส่งหาลำดับเบสด้วยเครื่อง Illumina",
+          "en": "DNA is extracted from a pure culture by the phenol-chloroform method, and the purity of the genomic DNA is analysed before Illumina sequencing."
         }
       },
       {
