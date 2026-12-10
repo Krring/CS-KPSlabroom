@@ -318,3 +318,4 @@ main.sub { max-width: 76rem; margin-inline: auto; }
 .task-cta .t { font-weight: 600; margin-bottom: 0.2rem; }
 .task-cta p:not(.t) { color: var(--muted); font-weight: 300; font-size: 0.97rem; }
 @media (max-width: 860px) { .tracker-box iframe { height: 900px; } }
+.task-links { display: flex; flex-wrap: wrap; gap: 0.4rem; }

@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700;800&display=swap">
-<link rel="stylesheet" href="assets/style.css?v=29">
+<link rel="stylesheet" href="assets/style.css?v=30">
 </head>
 <body>
 <header class="top">
@@ -49,7 +49,10 @@
     <div class="booking-layout">
       <div class="booking-main">
         <div class="booking-head">
-          <div></div>
+          <div class="task-links">
+            <a class="pill ghost small" id="tasks-manual" href="#" target="_blank" rel="noopener" hidden data-i18n="tasks.manual">คู่มือการใช้งาน</a>
+            <a class="pill ghost small" id="tasks-template" href="#" target="_blank" rel="noopener" hidden data-i18n="tasks.template">ดาวน์โหลดเทมเพลตรายงานผล (Word)</a>
+          </div>
           <a class="pill solid small" id="tasks-open" href="#" target="_blank" rel="noopener" hidden data-i18n="tasks.openNew">เปิดในหน้าต่างใหม่</a>
         </div>
         <div class="booking-box tracker-box" id="tasks-box"></div>
@@ -72,6 +75,6 @@
   <span data-bind="department"></span>
 </footer>
 
-<script src="assets/app.js?v=29"></script>
+<script src="assets/app.js?v=30"></script>
 </body>
 </html>

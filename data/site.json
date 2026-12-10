@@ -43,5 +43,7 @@
   "bookingEmbedUrl": "https://calendar.google.com/calendar/appointments/schedules/AcZssZ3Xv-wK_hWkcar0k9NhAjsN35-9U5_BQa59NBMX4zrHVizAlKt9oh4iM_9oTM-JwNiDW2CWJtCQ?gv=true",
   "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E0%B8%A0%E0%B8%B2%E0%B8%84%E0%B8%A7%E0%B8%B4%E0%B8%8A%E0%B8%B2%E0%B9%82%E0%B8%A3%E0%B8%84%E0%B8%9E%E0%B8%B7%E0%B8%8A+%E0%B8%81%E0%B8%B3%E0%B9%81%E0%B8%9E%E0%B8%87%E0%B9%81%E0%B8%AA%E0%B8%99",
   "taskTrackerUrl": "https://script.google.com/a/macros/ku.th/s/AKfycbwQo2ZRAamigypLjlZFefUDCRiJ1_3MoA0MgT3Bj4BiTjYbmvppBdZL4O42Tsh2-_C4/exec",
+  "taskManualUrl": "https://docs.google.com/document/d/1B-hdHprAGEZRz2yQyZ-H5Ya4i5TkHQYLXQ7o-_xQF8U/view",
+  "reportTemplateUrl": "https://drive.google.com/uc?export=download&id=14RvxLYl1lBmfuYECqLQF2K3l4_ZnMun_",
   "contactFormEndpoint": "https://script.google.com/macros/s/AKfycbwD4-KfloI_7kVvbsK2H1h9kW-rMedKnqYogFzCYWqP0bXt2nUOS3335HoCitLLpFrW/exec"
 }
