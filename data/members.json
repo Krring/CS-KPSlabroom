@@ -178,7 +178,11 @@
       "en": "Ms. Ratchadaporn Nonphala"
     },
     "photo": "img/ratchadaporn-nonphala.jpg",
-    "year": 3
+    "year": 3,
+    "note": {
+      "th": "การคัดแยก *Xanthomonas citri* subsp. *citri* จากพืชตระกูลส้ม",
+      "en": "Isolation of *Xanthomonas citri* subsp. *citri* from citrus plants"
+    }
   },
   {
     "group": "ug",
