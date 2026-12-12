@@ -6,7 +6,7 @@
       "nav.home": "หน้าแรก", "nav.research": "งานวิจัย", "nav.members": "สมาชิก", "nav.publications": "ผลงานตีพิมพ์",
       "nav.services": "บริการ", "nav.servicesLong": "บริการตรวจวิเคราะห์",
       "nav.news": "ข่าว", "nav.newsLong": "ข่าวและกิจกรรม", "nav.contact": "ติดต่อ",
-      "nav.portal": "สำหรับสมาชิกแล็บ",
+      "nav.portal": "สำหรับสมาชิกแล็บ", "nav.menu": "เมนู", "nav.close": "ปิดเมนู",
       "tasks.title": "ติดตามงานของนิสิต", "tasks.back": "กลับคลังความรู้", "tasks.lead": "บันทึกงานที่อาจารย์มอบหมาย ระบุวันที่เริ่มทำและกำหนดเสร็จ และอัปเดตสถานะงานของตนเอง",
       "tasks.accessTitle": "เข้าสู่ระบบด้วยบัญชี @ku.th", "tasks.accessBody": "นิสิตแต่ละคนเห็นและแก้ไขได้เฉพาะงานของตนเอง ถ้ากรอบด้านล่างว่างหรือขึ้นหน้าเข้าสู่ระบบที่ใช้งานไม่ได้ ให้กด “เปิดในหน้าต่างใหม่” ถ้าขึ้นข้อความว่ายังไม่ได้ลงทะเบียน ให้แจ้งอาจารย์",
       "tasks.openNew": "เปิดในหน้าต่างใหม่", "tasks.howTitle": "วิธีใช้",
@@ -53,7 +53,7 @@
       "nav.home": "Home", "nav.research": "Research", "nav.members": "People", "nav.publications": "Publications",
       "nav.services": "Services", "nav.servicesLong": "Analytical services",
       "nav.news": "News", "nav.newsLong": "News and events", "nav.contact": "Contact",
-      "nav.portal": "Lab members",
+      "nav.portal": "Lab members", "nav.menu": "Menu", "nav.close": "Close menu",
       "tasks.title": "Student task tracker", "tasks.back": "Back to the knowledge base", "tasks.lead": "Record tasks assigned by the PI, set start and target completion dates, and update the status of your own tasks.",
       "tasks.accessTitle": "Sign in with your @ku.th account", "tasks.accessBody": "Each student sees and edits only their own tasks. If the frame below is blank or shows a sign-in page that does not work, select “Open in a new window”. If it says your account is not registered, contact the PI.",
       "tasks.openNew": "Open in a new window", "tasks.howTitle": "How to use",
@@ -120,6 +120,10 @@
   }
   function rich(v) { return esc(v).replace(/\*([^*]+)\*/g, "<i>$1</i>").replace(/\{([^}]+)\}/g, '<span class="nw">$1</span>'); }
   function t(v) { return v && typeof v === "object" ? (v[lang] || v.th || v.en || "") : (v || ""); }
+  function pageTitle(head) {
+    var site = lang === "th" && data ? t(data.site.labName) : "Microbiome and Biocontrol Lab";
+    return head ? head + " | " + site : site;
+  }
   function badge(item) { return item && item.example ? '<span class="badge">' + UI[lang].example + "</span>" : ""; }
   function isPlaceholder(u) { return !u || /ใส่ลิงก์/.test(u); }
   function initial(name) { return name.replace(/^((ผศ|รศ|ศ|ดร|อ)\.\s*)+/, "").replace(/^(Dr\.?\s+)/, "").charAt(0); }
@@ -158,6 +162,10 @@
     var ui = UI[lang], s = data.site;
     document.documentElement.lang = lang;
     $("#lang-toggle").textContent = lang === "th" ? "EN" : "TH";
+    var tk = document.body.getAttribute("data-title");
+    if (tk) document.title = pageTitle(ui[tk]);
+    else if (HOME) document.title = lang === "th" ? t(s.labName) + " | Microbiome and Biocontrol Lab" : t(s.labName) + " | Kasetsart University";
+    setMenuLabel();
     document.querySelectorAll("[data-i18n]").forEach(function (el) {
       var k = el.getAttribute("data-i18n");
       if (ui[k]) el.textContent = ui[k];
@@ -232,7 +240,7 @@
     all.forEach(function (n) { counts[newsType(n)]++; });
     var list = all.filter(function (n) { return newsType(n) === tab; });
     var back = $(".page-head .back"); if (back) back.hidden = true;
-    document.title = ui["nav.newsLong"] + " | Microbiome and Biocontrol Lab";
+    document.title = pageTitle(ui["nav.newsLong"]);
     $("#news-page").innerHTML = '<div class="head"><h1>' + ui["nav.newsLong"] + "</h1></div>" +
       '<div class="filters"><div class="quick" role="tablist">' + ["news", "event"].map(function (k) {
         return '<a class="pill ghost" role="tab" href="#' + (k === "event" ? "events" : "news") + '" aria-pressed="' + (k === tab) + '" aria-selected="' + (k === tab) + '">' +
@@ -269,7 +277,7 @@
     var bk = $(".page-head .back"); if (bk) bk.hidden = false;
     data.news.forEach(function (x) { if (x.id && x.id === id) n = x; });
     if (!n) { $("#news-page").innerHTML = "<p>" + ui["news.none"] + "</p>"; return; }
-    document.title = t(n.title) + " | Microbiome and Biocontrol Lab";
+    document.title = pageTitle(t(n.title));
     $("#news-page").innerHTML = '<article class="news-full"><time datetime="' + esc(n.date) + '">' + esc(newsDate(n.date)) + "</time><h1>" +
       esc(t(n.title)) + badge(n) + "</h1>" + newsBody(t(n.body), n.table) + "</article>";
   }
@@ -373,7 +381,7 @@
       var el = $(p[0]); if (!el) return;
       el.hidden = !p[1] || isPlaceholder(p[1]); if (!el.hidden) el.href = p[1];
     });
-    document.title = ui["tasks.title"] + " | " + ui.short;
+    document.title = pageTitle(ui["tasks.title"]);
     if (!url || isPlaceholder(url)) {
       box.innerHTML = '<div class="booking-empty"><p class="t">' + esc(ui["tasks.none"]) + "</p></div>";
       open.hidden = true;
@@ -552,7 +560,7 @@
     list.forEach(function (x) { if (x.id === svcSel) v = x; });
     if (!v) { v = list[0]; svcSel = v ? v.id : ""; }
     if (!v) { $("#svc-page").innerHTML = "<p>" + ui.empty + "</p>"; return; }
-    document.title = t(v.title) + " | Microbiome and Biocontrol Lab";
+    document.title = pageTitle(t(v.title));
     var tabs = '<div class="svc-tabs" role="tablist" aria-label="' + esc(ui["nav.servicesLong"]) + '">' + list.map(function (x) {
       var on = x.id === v.id;
       return '<a class="svc-tab' + (on ? " on" : "") + '" role="tab" aria-selected="' + on + '" href="service.html?id=' + encodeURIComponent(x.id) + '" data-id="' + esc(x.id) + '">' + esc(t(x.title)) + "</a>";
@@ -702,6 +710,37 @@
         renderFull();
       });
     });
+  }
+
+  // Mobile menu: the header nav is hidden below 960px, so a button opens it as a drop-down panel.
+  var topBar = $(".top"), navEl = $(".top nav"), menuBtn = null;
+  function setMenuLabel() {
+    if (!menuBtn) return;
+    var open = topBar.classList.contains("menu-open");
+    menuBtn.setAttribute("aria-label", UI[lang][open ? "nav.close" : "nav.menu"]);
+  }
+  function setMenu(open) {
+    topBar.classList.toggle("menu-open", open);
+    menuBtn.setAttribute("aria-expanded", String(open));
+    setMenuLabel();
+  }
+  if (topBar && navEl) {
+    navEl.id = navEl.id || "site-nav";
+    menuBtn = document.createElement("button");
+    menuBtn.type = "button";
+    menuBtn.className = "pill menu-btn";
+    menuBtn.setAttribute("aria-controls", navEl.id);
+    menuBtn.setAttribute("aria-expanded", "false");
+    menuBtn.innerHTML = '<span class="menu-ico" aria-hidden="true"><i></i><i></i><i></i></span>';
+    $(".top .actions").appendChild(menuBtn);
+    setMenuLabel();
+    menuBtn.addEventListener("click", function () { setMenu(!topBar.classList.contains("menu-open")); });
+    navEl.addEventListener("click", function (e) { if (e.target.closest("a")) setMenu(false); });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && topBar.classList.contains("menu-open")) { setMenu(false); menuBtn.focus(); }
+    });
+    document.addEventListener("click", function (e) { if (!topBar.contains(e.target)) setMenu(false); });
+    window.matchMedia("(min-width: 961px)").addEventListener("change", function (m) { if (m.matches) setMenu(false); });
   }
 
   $("#lang-toggle").addEventListener("click", function () {
