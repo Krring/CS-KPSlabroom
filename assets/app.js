@@ -271,9 +271,21 @@
     if (!n) { $("#news-page").innerHTML = "<p>" + ui["news.none"] + "</p>"; return; }
     document.title = t(n.title) + " | Microbiome and Biocontrol Lab";
     $("#news-page").innerHTML = '<article class="news-full"><time datetime="' + esc(n.date) + '">' + esc(newsDate(n.date)) + "</time><h1>" +
-      esc(t(n.title)) + badge(n) + "</h1>" + t(n.body).split(/\n+/).map(function (para) {
-        return para.trim() === "{table}" ? newsTable(n.table) : "<p>" + linkify(esc(para)) + "</p>";
-      }).join("") + "</article>";
+      esc(t(n.title)) + badge(n) + "</h1>" + newsBody(t(n.body), n.table) + "</article>";
+  }
+  function newsBody(body, table) {
+    var out = [], list = null;
+    body.split(/\n+/).forEach(function (line) {
+      var s = line.trim(), m = /^[-•]\s+(.*)$/.exec(s);
+      if (m) { (list = list || []).push("<li>" + linkify(rich(m[1])) + "</li>"); return; }
+      if (list) { out.push("<ul>" + list.join("") + "</ul>"); list = null; }
+      if (!s) return;
+      if (s === "{table}") out.push(newsTable(table));
+      else if (/^##\s+/.test(s)) out.push("<h2>" + rich(s.replace(/^##\s+/, "")) + "</h2>");
+      else out.push("<p>" + linkify(rich(s)) + "</p>");
+    });
+    if (list) out.push("<ul>" + list.join("") + "</ul>");
+    return out.join("");
   }
 
   var GRAD = { postdoc: 1, phd: 1, ms: 1, staff: 1 };

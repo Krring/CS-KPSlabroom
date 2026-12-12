@@ -222,6 +222,9 @@ main > .block { max-width: 76rem; margin-inline: auto; padding-block: clamp(1.75
 .news-full time { font-size: 0.93rem; color: var(--accent-ink); }
 .news-full h1 { font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 400; line-height: 1.35; }
 .news-full p { line-height: 1.8; }
+.news-full h2 { font-size: 1.2rem; font-weight: 600; color: var(--accent-ink); margin-top: 0.6rem; }
+.news-full ul { margin: 0; padding-left: 1.4rem; display: grid; gap: 0.35rem; line-height: 1.75; }
+.news-full ul a { color: var(--accent-ink); word-break: break-all; }
 .news-full p a { color: var(--accent-ink); word-break: break-all; }
 .news-table { margin-block: 0.4rem; }
 .news-table .cap { font-weight: 500; margin-bottom: 0.5rem; }
