@@ -79,6 +79,15 @@ nav a[aria-current="page"] { color: var(--accent-ink); font-weight: 600; }
 .pill.on-dark { border-color: color-mix(in srgb, var(--on-moss) 35%, transparent); color: var(--on-moss); }
 .pill.on-dark:hover { border-color: var(--on-moss); }
 
+/* Mobile menu button (added by app.js; shown below 960px) */
+.menu-btn { display: none; background: transparent; border-color: var(--line); color: var(--ink); width: 3rem; padding: 0; }
+.menu-btn:hover { border-color: var(--ink); }
+.menu-ico { display: grid; gap: 4px; width: 18px; }
+.menu-ico i { display: block; height: 2px; border-radius: 2px; background: currentColor; transition: transform .2s ease, opacity .2s ease; }
+.menu-open .menu-ico i:nth-child(1) { transform: translateY(6px) rotate(45deg); }
+.menu-open .menu-ico i:nth-child(2) { opacity: 0; }
+.menu-open .menu-ico i:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
+
 /* Hero */
 .hero {
   position: relative; overflow: hidden; isolation: isolate;
@@ -260,6 +269,15 @@ footer { max-width: 76rem; margin: 0 auto; padding-block: 2.5rem 3rem; display: 
 
 @media (max-width: 960px) {
   nav { display: none; }
+  .menu-btn { display: inline-flex; }
+  .top { position: sticky; }
+  .top.menu-open nav {
+    display: grid; gap: 0.15rem; position: absolute; left: 0; right: 0; top: calc(100% + 8px);
+    padding: 0.6rem; border-radius: var(--r-md); font-size: 1rem;
+    background: var(--paper); border: 1px solid var(--line); box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
+  }
+  .top.menu-open nav a { padding: 0.7rem 0.9rem; border-radius: 10px; color: var(--ink); }
+  .top.menu-open nav a:hover, .top.menu-open nav a[aria-current="page"] { background: var(--surface); }
   .actions { margin-left: auto; }
   .bento { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .tile, .tile:nth-child(2) { grid-column: span 1; }
