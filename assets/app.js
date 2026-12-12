@@ -224,13 +224,27 @@
       return '<a href="' + href + '" target="_blank" rel="noopener">' + u + "</a>";
     });
   }
+  function newsTable(tb) {
+    tb = t(tb);
+    if (!tb || !tb.head || !tb.rows) return "";
+    var h = tb.head;
+    return '<div class="news-table">' + (tb.caption ? '<p class="cap">' + esc(tb.caption) + "</p>" : "") + "<table><thead><tr>" +
+      h.map(function (c) { return '<th scope="col">' + esc(c) + "</th>"; }).join("") + "</tr></thead><tbody>" +
+      tb.rows.map(function (r) {
+        return '<tr><th scope="row">' + esc(r[0]) + "</th>" + r.slice(1).map(function (c, i) {
+          return '<td data-label="' + esc(h[i + 1] || "") + '">' + esc(c) + "</td>";
+        }).join("") + "</tr>";
+      }).join("") + "</tbody></table></div>";
+  }
   function renderNews() {
     var ui = UI[lang], id = kbParam("id"), n = null;
     data.news.forEach(function (x) { if (x.id && x.id === id) n = x; });
     if (!n) { $("#news-page").innerHTML = "<p>" + ui["news.none"] + "</p>"; return; }
     document.title = t(n.title) + " | Microbiome and Biocontrol Lab";
     $("#news-page").innerHTML = '<article class="news-full"><time datetime="' + esc(n.date) + '">' + esc(newsDate(n.date)) + "</time><h1>" +
-      esc(t(n.title)) + badge(n) + "</h1>" + t(n.body).split(/\n+/).map(function (para) { return "<p>" + linkify(esc(para)) + "</p>"; }).join("") + "</article>";
+      esc(t(n.title)) + badge(n) + "</h1>" + t(n.body).split(/\n+/).map(function (para) {
+        return para.trim() === "{table}" ? newsTable(n.table) : "<p>" + linkify(esc(para)) + "</p>";
+      }).join("") + "</article>";
   }
 
   var GRAD = { postdoc: 1, phd: 1, ms: 1, staff: 1 };
