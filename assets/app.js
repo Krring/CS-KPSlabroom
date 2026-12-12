@@ -47,7 +47,7 @@
       "lvl.postdoc": "นักวิจัยหลังปริญญาเอก", "lvl.phd": "ป.เอก", "lvl.ms": "ป.โท", "lvl.ug": "ป.ตรี", "mem.all": "ดูสมาชิกทั้งหมด {n} คน", "mem.lead": "หัวหน้าห้องปฏิบัติการ นิสิตบัณฑิตศึกษา นิสิตปริญญาตรี และศิษย์เก่า", "lvl.year": "ปี {n}", "topic": "หัวข้อวิจัย:", "topic.ug": "หัวข้อปัญหาพิเศษ:", "lvl.staff": "เจ้าหน้าที่",
       "kicker": "ภาควิชาโรคพืช คณะเกษตร กำแพงแสน มหาวิทยาลัยเกษตรศาสตร์ วิทยาเขตกำแพงแสน",
       "short": "Microbiome and Biocontrol Laboratory",
-      "news.more": "อ่านต่อ", "news.back": "กลับไปหน้าข่าว", "news.none": "ไม่พบข่าวนี้", "example": "ตัวอย่าง", "empty": "ยังไม่มีรายการ", "loadError": "โหลดข้อมูลไม่สำเร็จ ตรวจรูปแบบไฟล์ในโฟลเดอร์ data/"
+      "news.more": "อ่านต่อ", "news.back": "กลับไปหน้าข่าวและกิจกรรม", "news.all": "ดูข่าวและกิจกรรมทั้งหมด", "news.type.news": "ข่าว", "news.type.event": "กิจกรรม", "news.tab.news": "ข่าว", "news.tab.event": "กิจกรรม", "news.none": "ไม่พบข่าวนี้", "example": "ตัวอย่าง", "empty": "ยังไม่มีรายการ", "loadError": "โหลดข้อมูลไม่สำเร็จ ตรวจรูปแบบไฟล์ในโฟลเดอร์ data/"
     },
     en: {
       "nav.home": "Home", "nav.research": "Research", "nav.members": "People", "nav.publications": "Publications",
@@ -94,7 +94,7 @@
       "lvl.postdoc": "Postdoc", "lvl.phd": "Ph.D.", "lvl.ms": "M.Sc.", "lvl.ug": "B.Sc.", "mem.all": "See all {n} members", "mem.lead": "Principal investigator, graduate and undergraduate students, and alumni", "lvl.year": "Year {n}", "topic": "Research topic:", "topic.ug": "Special problem:", "lvl.staff": "Staff",
       "kicker": "Department of Plant Pathology, Faculty of Agriculture at Kamphaeng Saen, Kasetsart University, Kamphaeng Saen Campus",
       "short": "Microbiome and Biocontrol Laboratory",
-      "news.more": "Read more", "news.back": "Back to news", "news.none": "This news item was not found", "example": "Example", "empty": "Nothing here yet", "loadError": "Could not load data. Check the file format in the data/ folder"
+      "news.more": "Read more", "news.back": "Back to news and events", "news.all": "See all news and events", "news.type.news": "News", "news.type.event": "Event", "news.tab.news": "News", "news.tab.event": "Events", "news.none": "This news item was not found", "example": "Example", "empty": "Nothing here yet", "loadError": "Could not load data. Check the file format in the data/ folder"
     }
   };
   var GROUP_ORDER = ["pi", "postdoc", "phd", "ms", "ug", "staff", "alumni"];
@@ -190,7 +190,7 @@
     renderMembers(false);
 
     var pubs = sortedPubs();
-    var LIMIT = 10;
+    var LIMIT = 5;
     $("#pub-list").innerHTML = pubs.length ? pubs.slice(0, LIMIT).map(pubItem).join("") : '<li class="pub"><span></span><div>' + ui.empty + "</div></li>";
     var more = $("#pub-more");
     if (more) {
@@ -204,14 +204,41 @@
       return '<article class="svc"><h3>' + esc(t(v.title)) + badge(v) + "</h3><p>" + esc(t(v.body)) + "</p>" + smp + more + "</article>";
     }).join("");
 
-    $("#news-list").innerHTML = data.news.length ? data.news.map(function (n) {
-      var link = n.id ? "news.html?id=" + encodeURIComponent(n.id) : "";
-      var head = link ? '<a href="' + link + '">' + esc(t(n.title)) + "</a>" : esc(t(n.title));
-      var text = n.summary ? t(n.summary) : t(n.body);
-      return '<article class="news-item"><time datetime="' + esc(n.date) + '">' + esc(newsDate(n.date)) + '</time><div class="t">' +
-        head + badge(n) + "</div><p>" + esc(text) + "</p>" +
-        (link ? '<a class="svc-more" href="' + link + '">' + ui["news.more"] + " &rarr;</a>" : "") + "</article>";
-    }).join("") : "<p>" + ui.empty + "</p>";
+    var latest = sortedNews().slice(0, 4);
+    $("#news-list").innerHTML = latest.length ? latest.map(newsBox).join("") : "<p>" + ui.empty + "</p>";
+  }
+  function newsType(n) { return n.type === "event" ? "event" : "news"; }
+  function sortedNews() {
+    return data.news.slice().sort(function (a, b) { return a.date < b.date ? 1 : a.date > b.date ? -1 : 0; });
+  }
+  function newsLink(n) { return n.id ? "news.html?id=" + encodeURIComponent(n.id) : "news.html#" + (newsType(n) === "event" ? "events" : "news"); }
+  function newsBox(n) {
+    var ui = UI[lang], ty = newsType(n);
+    return '<a class="news-box" href="' + newsLink(n) + '"><span class="meta-line"><span class="tag tag-' + ty + '">' + ui["news.type." + ty] + "</span>" +
+      '<time datetime="' + esc(n.date) + '">' + esc(newsDate(n.date)) + '</time></span><span class="t">' + esc(t(n.title)) + "</span>" + badge(n) + "</a>";
+  }
+  function newsItem(n) {
+    var ui = UI[lang];
+    var link = n.id ? "news.html?id=" + encodeURIComponent(n.id) : "";
+    var head = link ? '<a href="' + link + '">' + esc(t(n.title)) + "</a>" : esc(t(n.title));
+    var text = n.summary ? t(n.summary) : t(n.body);
+    return '<article class="news-item"><time datetime="' + esc(n.date) + '">' + esc(newsDate(n.date)) + '</time><div class="t">' +
+      head + badge(n) + "</div><p>" + esc(text) + "</p>" +
+      (link ? '<a class="svc-more" href="' + link + '">' + ui["news.more"] + " &rarr;</a>" : "") + "</article>";
+  }
+  function renderNewsList() {
+    var ui = UI[lang], tab = location.hash === "#events" ? "event" : "news";
+    var all = sortedNews(), counts = { news: 0, event: 0 };
+    all.forEach(function (n) { counts[newsType(n)]++; });
+    var list = all.filter(function (n) { return newsType(n) === tab; });
+    var back = $(".page-head .back"); if (back) back.hidden = true;
+    document.title = ui["nav.newsLong"] + " | Microbiome and Biocontrol Lab";
+    $("#news-page").innerHTML = '<div class="head"><h1>' + ui["nav.newsLong"] + "</h1></div>" +
+      '<div class="filters"><div class="quick" role="tablist">' + ["news", "event"].map(function (k) {
+        return '<a class="pill ghost" role="tab" href="#' + (k === "event" ? "events" : "news") + '" aria-pressed="' + (k === tab) + '" aria-selected="' + (k === tab) + '">' +
+          ui["news.tab." + k] + " (" + counts[k] + ")</a>";
+      }).join("") + "</div></div>" +
+      '<div class="news">' + (list.length ? list.map(newsItem).join("") : '<p class="empty">' + ui.empty + "</p>") + "</div>";
   }
   function newsDate(v) {
     var d = new Date(v + "T00:00:00"), fmt;
@@ -238,6 +265,8 @@
   }
   function renderNews() {
     var ui = UI[lang], id = kbParam("id"), n = null;
+    if (!id) { renderNewsList(); return; }
+    var bk = $(".page-head .back"); if (bk) bk.hidden = false;
     data.news.forEach(function (x) { if (x.id && x.id === id) n = x; });
     if (!n) { $("#news-page").innerHTML = "<p>" + ui["news.none"] + "</p>"; return; }
     document.title = t(n.title) + " | Microbiome and Biocontrol Lab";
@@ -669,8 +698,10 @@
     if (data) render();
   });
 
+  window.addEventListener("hashchange", function () { if (data && $("#news-page") && !kbParam("id")) renderNewsList(); });
+
   load().then(function (d) { data = d; render(); wireFilters(); wireCopy(); wireForm(); }).catch(function (e) {
-    var target = $("#research-list") || $("#pub-full") || $("#kb-list");
+    var target = $("#research-list") || $("#pub-full") || $("#kb-list") || $("#news-page");
     if (target) target.textContent = UI[lang].loadError;
     if (window.console) console.error(e);
   });
