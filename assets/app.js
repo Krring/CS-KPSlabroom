@@ -47,7 +47,7 @@
       "lvl.postdoc": "นักวิจัยหลังปริญญาเอก", "lvl.phd": "ป.เอก", "lvl.ms": "ป.โท", "lvl.ug": "ป.ตรี", "mem.all": "ดูสมาชิกทั้งหมด {n} คน", "mem.lead": "หัวหน้าห้องปฏิบัติการ นิสิตบัณฑิตศึกษา นิสิตปริญญาตรี และศิษย์เก่า", "lvl.year": "ปี {n}", "topic": "หัวข้อวิจัย:", "topic.ug": "หัวข้อปัญหาพิเศษ:", "lvl.staff": "เจ้าหน้าที่",
       "kicker": "ภาควิชาโรคพืช คณะเกษตร กำแพงแสน มหาวิทยาลัยเกษตรศาสตร์ วิทยาเขตกำแพงแสน",
       "short": "Microbiome and Biocontrol Laboratory",
-      "example": "ตัวอย่าง", "empty": "ยังไม่มีรายการ", "loadError": "โหลดข้อมูลไม่สำเร็จ ตรวจรูปแบบไฟล์ในโฟลเดอร์ data/"
+      "news.more": "อ่านต่อ", "news.back": "กลับไปหน้าข่าว", "news.none": "ไม่พบข่าวนี้", "example": "ตัวอย่าง", "empty": "ยังไม่มีรายการ", "loadError": "โหลดข้อมูลไม่สำเร็จ ตรวจรูปแบบไฟล์ในโฟลเดอร์ data/"
     },
     en: {
       "nav.home": "Home", "nav.research": "Research", "nav.members": "People", "nav.publications": "Publications",
@@ -94,7 +94,7 @@
       "lvl.postdoc": "Postdoc", "lvl.phd": "Ph.D.", "lvl.ms": "M.Sc.", "lvl.ug": "B.Sc.", "mem.all": "See all {n} members", "mem.lead": "Principal investigator, graduate and undergraduate students, and alumni", "lvl.year": "Year {n}", "topic": "Research topic:", "topic.ug": "Special problem:", "lvl.staff": "Staff",
       "kicker": "Department of Plant Pathology, Faculty of Agriculture at Kamphaeng Saen, Kasetsart University, Kamphaeng Saen Campus",
       "short": "Microbiome and Biocontrol Laboratory",
-      "example": "Example", "empty": "Nothing here yet", "loadError": "Could not load data. Check the file format in the data/ folder"
+      "news.more": "Read more", "news.back": "Back to news", "news.none": "This news item was not found", "example": "Example", "empty": "Nothing here yet", "loadError": "Could not load data. Check the file format in the data/ folder"
     }
   };
   var GROUP_ORDER = ["pi", "postdoc", "phd", "ms", "ug", "staff", "alumni"];
@@ -180,6 +180,7 @@
     if ($("#kb-page")) { renderKb(); return; }
     if ($("#tasks-page")) { renderTasks(); return; }
     if ($("#svc-page")) { renderService(); return; }
+    if ($("#news-page")) { renderNews(); return; }
     if ($("#members-page")) { renderMembers(true); return; }
     $("#research-list").innerHTML = data.research.map(function (r, i) {
       return '<article class="tile"><svg class="glyph" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
@@ -203,14 +204,27 @@
       return '<article class="svc"><h3>' + esc(t(v.title)) + badge(v) + "</h3><p>" + esc(t(v.body)) + "</p>" + smp + more + "</article>";
     }).join("");
 
-    var fmt;
-    try { fmt = new Intl.DateTimeFormat(lang === "th" ? "th-TH" : "en-GB", { day: "numeric", month: "long", year: "numeric" }); } catch (e) {}
     $("#news-list").innerHTML = data.news.length ? data.news.map(function (n) {
-      var d = new Date(n.date + "T00:00:00");
-      var label = fmt && !isNaN(d) ? fmt.format(d) : n.date;
-      return '<article class="news-item"><time datetime="' + esc(n.date) + '">' + esc(label) + '</time><div class="t">' +
-        esc(t(n.title)) + badge(n) + "</div><p>" + esc(t(n.body)) + "</p></article>";
+      var link = n.id ? "news.html?id=" + encodeURIComponent(n.id) : "";
+      var head = link ? '<a href="' + link + '">' + esc(t(n.title)) + "</a>" : esc(t(n.title));
+      var text = n.summary ? t(n.summary) : t(n.body);
+      return '<article class="news-item"><time datetime="' + esc(n.date) + '">' + esc(newsDate(n.date)) + '</time><div class="t">' +
+        head + badge(n) + "</div><p>" + esc(text) + "</p>" +
+        (link ? '<a class="svc-more" href="' + link + '">' + ui["news.more"] + " &rarr;</a>" : "") + "</article>";
     }).join("") : "<p>" + ui.empty + "</p>";
+  }
+  function newsDate(v) {
+    var d = new Date(v + "T00:00:00"), fmt;
+    try { fmt = new Intl.DateTimeFormat(lang === "th" ? "th-TH" : "en-GB", { day: "numeric", month: "long", year: "numeric" }); } catch (e) {}
+    return fmt && !isNaN(d) ? fmt.format(d) : v;
+  }
+  function renderNews() {
+    var ui = UI[lang], id = kbParam("id"), n = null;
+    data.news.forEach(function (x) { if (x.id && x.id === id) n = x; });
+    if (!n) { $("#news-page").innerHTML = "<p>" + ui["news.none"] + "</p>"; return; }
+    document.title = t(n.title) + " | Microbiome and Biocontrol Lab";
+    $("#news-page").innerHTML = '<article class="news-full"><time datetime="' + esc(n.date) + '">' + esc(newsDate(n.date)) + "</time><h1>" +
+      esc(t(n.title)) + badge(n) + "</h1>" + t(n.body).split(/\n+/).map(function (para) { return "<p>" + esc(para) + "</p>"; }).join("") + "</article>";
   }
 
   var GRAD = { postdoc: 1, phd: 1, ms: 1, staff: 1 };
