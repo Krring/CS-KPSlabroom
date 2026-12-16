@@ -138,6 +138,8 @@
     })).then(function (arr) {
       var d = {};
       FILES.forEach(function (f, i) { d[f] = arr[i]; });
+      // Items marked "hidden": true stay in the JSON but are not shown on the site.
+      FILES.forEach(function (f) { if (Array.isArray(d[f])) d[f] = d[f].filter(function (x) { return !(x && x.hidden); }); });
       return d;
     });
   }

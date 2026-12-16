@@ -425,6 +425,7 @@
   },
   {
     "id": "pgp-traits",
+    "hidden": true,
     "title": {
       "th": "ทดสอบคุณสมบัติส่งเสริมการเจริญเติบโตของพืช",
       "en": "Plant growth-promoting trait assays"
